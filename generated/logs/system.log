@@ -83924,3 +83924,55 @@ NameError: name 'post_link' is not defined
 2026-11-27 17:28:11,795 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-11-27_pins.csv com 8 keywords
 2026-11-27 17:28:11,797 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'This Dietary Supplement May Have An Unexpected Benefit For The Brain' (intent=list)
 2026-11-27 17:28:11,797 INFO __main__ - [Tentativa 1 (Post 1/1)] ✓ Publicado com sucesso: 'This Dietary Supplement May Have An Unexpected Benefit For The Brain' | 3 Pins gerados
+2026-11-28 16:09:45,322 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-11-28 16:09:45,416 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-28 16:09:45,644 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-28 16:09:45,733 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-28 16:09:45,842 INFO httpx2 - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-11-28 16:09:45,869 INFO __main__ - Buscando trending topics para USA...
+2026-11-28 16:09:46,029 WARNING src.app.trend_research - Failed to fetch Google Trends (404/Error): The request failed: Google returned a response with code 404. Moving to fallbacks.
+2026-11-28 16:09:50,862 INFO src.app.trend_research - Gathered 16 unique trending topics.
+2026-11-28 16:09:50,864 INFO __main__ - ═══ INICIANDO RUN DIÁRIO (Meta: 1 posts/dia | Até 6 tentativas) ═══
+2026-11-28 16:09:50,864 INFO __main__ - ─── Tentativa 1 (Post 1/1) ───
+2026-11-28 16:09:50,864 INFO __main__ - [Tentativa 1 (Post 1/1)] Usando trending topic: Yale scientists may have found a shortcut to the anti-aging benefits of eating less
+2026-11-28 16:09:50,864 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#1 rodada=1 enviando...
+2026-11-28 16:09:51,928 WARNING src.app.gemini_client - [Gemini] key#1 status=503 (alta demanda no modelo gemini-3.6-flash) — tentando próxima key
+2026-11-28 16:09:56,929 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#2 rodada=1 enviando...
+2026-11-28 16:09:58,332 WARNING src.app.gemini_client - [Gemini] key#2 status=503 (alta demanda no modelo gemini-3.6-flash) — tentando próxima key
+2026-11-28 16:10:03,332 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#3 rodada=1 enviando...
+2026-11-28 16:10:05,596 WARNING src.app.gemini_client - [Gemini] key#3 status=503 (alta demanda no modelo gemini-3.6-flash) — tentando próxima key
+2026-11-28 16:10:10,597 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#4 rodada=1 enviando...
+2026-11-28 16:10:11,666 WARNING src.app.gemini_client - [Gemini] key#4 status=503 (alta demanda no modelo gemini-3.6-flash) — tentando próxima key
+2026-11-28 16:10:16,666 WARNING src.app.gemini_client - [Gemini] Todas as keys falharam no modelo gemini-3.6-flash na rodada 1. Aguardando 5s antes de tentar no modelo gemini-3.8-flash.
+2026-11-28 16:10:21,666 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.8-flash key#1 rodada=2 enviando...
+2026-11-28 16:10:23,970 WARNING src.app.gemini_client - [Gemini] key#1 status=503 (alta demanda no modelo gemini-3.8-flash) — tentando próxima key
+2026-11-28 16:10:33,970 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.8-flash key#2 rodada=2 enviando...
+2026-11-28 16:11:34,024 WARNING src.app.gemini_client - [Gemini] key#2 timeout
+2026-11-28 16:11:34,025 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.8-flash key#3 rodada=2 enviando...
+2026-11-28 16:11:36,922 WARNING src.app.gemini_client - [Gemini] key#3 status=503 (alta demanda no modelo gemini-3.8-flash) — tentando próxima key
+2026-11-28 16:11:46,922 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.8-flash key#4 rodada=2 enviando...
+2026-11-28 16:11:50,563 WARNING src.app.gemini_client - [Gemini] key#4 status=503 (alta demanda no modelo gemini-3.8-flash) — tentando próxima key
+2026-11-28 16:12:00,564 WARNING src.app.gemini_client - [Gemini] Todas as keys falharam no modelo gemini-3.8-flash na rodada 2. Aguardando 10s antes de tentar no modelo gemini-3.8-flash.
+2026-11-28 16:12:10,564 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.8-flash key#1 rodada=3 enviando...
+2026-11-28 16:13:10,639 WARNING src.app.gemini_client - [Gemini] key#1 timeout
+2026-11-28 16:13:10,639 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.8-flash key#2 rodada=3 enviando...
+2026-11-28 16:14:10,717 WARNING src.app.gemini_client - [Gemini] key#2 timeout
+2026-11-28 16:14:10,717 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.8-flash key#3 rodada=3 enviando...
+2026-11-28 16:14:12,185 WARNING src.app.gemini_client - [Gemini] key#3 status=503 (alta demanda no modelo gemini-3.8-flash) — tentando próxima key
+2026-11-28 16:14:27,185 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.8-flash key#4 rodada=3 enviando...
+2026-11-28 16:14:34,517 WARNING src.app.gemini_client - [Gemini] key#4 status=503 (alta demanda no modelo gemini-3.8-flash) — tentando próxima key
+2026-11-28 16:14:49,518 ERROR __main__ - [Tentativa 1 (Post 1/1)] Gemini indisponível após 3 rodadas. Últimos erros: key#1 timeout; key#2 timeout; key#3 status=503 (alta demanda no modelo gemini-3.8-flash); key#4 status=503 (alta demanda no modelo gemini-3.8-flash)
+2026-11-28 16:14:49,519 WARNING __main__ - [Tentativa 1 (Post 1/1)] Tentativa descartada sem publicação.
+2026-11-28 16:14:49,519 INFO __main__ - ─── Tentativa 2 (Post 1/1) ───
+2026-11-28 16:14:49,519 INFO __main__ - [Tentativa 2 (Post 1/1)] Usando trending topic: Your daily coffee may be changing your gut in surprising ways
+2026-11-28 16:14:49,519 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#1 rodada=1 enviando...
+2026-11-28 16:14:56,377 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#1 rodada=1 OK finishReason=STOP len_chars=7272
+2026-11-28 16:14:56,574 INFO src.app.duplicate_checker - Indexed post: your-daily-coffee-may-be-changing-your-gut-in-surprising-ways (Total: 232)
+2026-11-28 16:14:56,576 INFO src.app.pinterest_seo - [PinterestSEO] Gerados 3 pins para 'Your Daily Coffee May Be Chang': [1] The Science: How Daily Co | [2] Coffee Causing Stomach Up | [3] Your Daily Coffee May Be 
+2026-11-28 16:14:59,676 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-11-28_pins.csv com 8 keywords
+2026-11-28 16:14:59,678 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'The Science: How Daily Coffee Changes Your Gut' (intent=guide)
+2026-11-28 16:15:01,571 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-11-28_pins.csv com 8 keywords
+2026-11-28 16:15:01,573 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Coffee Causing Stomach Upset? Try This Gut Fix' (intent=mistakes)
+2026-11-28 16:15:03,587 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-11-28_pins.csv com 8 keywords
+2026-11-28 16:15:03,589 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Your Daily Coffee May Be Changing Your Gut In Surprising Ways' (intent=list)
+2026-11-28 16:15:03,589 INFO __main__ - [Tentativa 2 (Post 1/1)] ✓ Publicado com sucesso: 'Your Daily Coffee May Be Changing Your Gut In Surprising Ways' | 3 Pins gerados
