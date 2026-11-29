@@ -83976,3 +83976,27 @@ NameError: name 'post_link' is not defined
 2026-11-28 16:15:03,587 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-11-28_pins.csv com 8 keywords
 2026-11-28 16:15:03,589 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Your Daily Coffee May Be Changing Your Gut In Surprising Ways' (intent=list)
 2026-11-28 16:15:03,589 INFO __main__ - [Tentativa 2 (Post 1/1)] ✓ Publicado com sucesso: 'Your Daily Coffee May Be Changing Your Gut In Surprising Ways' | 3 Pins gerados
+2026-11-29 16:13:54,570 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-11-29 16:13:54,669 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-29 16:13:54,903 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-29 16:13:54,998 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-29 16:13:55,112 INFO httpx2 - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-11-29 16:13:55,139 INFO __main__ - Buscando trending topics para USA...
+2026-11-29 16:13:55,279 WARNING src.app.trend_research - Failed to fetch Google Trends (404/Error): The request failed: Google returned a response with code 404. Moving to fallbacks.
+2026-11-29 16:13:58,118 INFO src.app.trend_research - Gathered 16 unique trending topics.
+2026-11-29 16:13:58,120 INFO __main__ - ═══ INICIANDO RUN DIÁRIO (Meta: 1 posts/dia | Até 6 tentativas) ═══
+2026-11-29 16:13:58,120 INFO __main__ - ─── Tentativa 1 (Post 1/1) ───
+2026-11-29 16:13:58,121 INFO __main__ - [Tentativa 1 (Post 1/1)] Usando trending topic: Yale scientists may have found a shortcut to the anti-aging benefits of eating less
+2026-11-29 16:13:58,121 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#1 rodada=1 enviando...
+2026-11-29 16:14:58,159 WARNING src.app.gemini_client - [Gemini] key#1 timeout
+2026-11-29 16:14:58,159 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#2 rodada=1 enviando...
+2026-11-29 16:15:10,072 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#2 rodada=1 OK finishReason=STOP len_chars=8389
+2026-11-29 16:15:10,278 INFO src.app.duplicate_checker - Indexed post: yale-scientists-may-have-found-a-shortcut-to-the-anti-aging-benefits-of-eating-l (Total: 233)
+2026-11-29 16:15:10,280 INFO src.app.pinterest_seo - [PinterestSEO] Gerados 3 pins para 'Yale Scientists May Have Found': [1] How Yale Research Unlocke | [2] Can't Fast Long-Term? Try | [3] Yale Anti-Aging Study: Ho
+2026-11-29 16:15:14,194 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-11-29_pins.csv com 8 keywords
+2026-11-29 16:15:14,196 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'How Yale Research Unlocked Anti-Aging Without Starvation' (intent=guide)
+2026-11-29 16:15:16,689 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-11-29_pins.csv com 8 keywords
+2026-11-29 16:15:16,691 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Can't Fast Long-Term? Try This Yale-Backed Anti-Aging Fix' (intent=mistakes)
+2026-11-29 16:15:18,735 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-11-29_pins.csv com 8 keywords
+2026-11-29 16:15:18,737 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Yale Anti-Aging Study: How to Benefit Without Eating Less' (intent=list)
+2026-11-29 16:15:18,737 INFO __main__ - [Tentativa 1 (Post 1/1)] ✓ Publicado com sucesso: 'Yale Scientists May Have Found A Shortcut To Anti-Aging Benefits' | 3 Pins gerados
