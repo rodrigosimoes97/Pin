@@ -84189,3 +84189,25 @@ NameError: name 'post_link' is not defined
 2026-11-30 20:50:42,244 WARNING src.app.gemini_client - [Gemini] key#4 status=429 (quota/rate limit) retry_delay=60s — alternando para próxima key
 2026-11-30 20:50:43,244 ERROR __main__ - [Tentativa 6 (Post 1/1)] Gemini indisponível após 3 rodadas. Últimos erros: key#1 status=429 (quota/rate limit) retry_delay=60s; key#2 status=503 (alta demanda no modelo gemini-3.8-flash); key#3 status=503 (alta demanda no modelo gemini-3.8-flash); key#4 status=429 (quota/rate limit) retry_delay=60s
 2026-11-30 20:50:43,244 ERROR __main__ - Interrompendo tentativas restantes devido a cota esgotada na API.
+2026-12-02 04:22:21,511 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-12-02 04:22:21,558 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-12-02 04:22:21,733 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-02 04:22:21,786 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-02 04:22:21,850 INFO httpx2 - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-12-02 04:22:21,878 INFO __main__ - Buscando trending topics para USA...
+2026-12-02 04:22:22,215 WARNING src.app.trend_research - Failed to fetch Google Trends (404/Error): The request failed: Google returned a response with code 404. Moving to fallbacks.
+2026-12-02 04:22:36,425 INFO src.app.trend_research - Gathered 8 unique trending topics.
+2026-12-02 04:22:36,426 INFO __main__ - ═══ INICIANDO RUN DIÁRIO (Meta: 1 posts/dia | Até 6 tentativas) ═══
+2026-12-02 04:22:36,426 INFO __main__ - ─── Tentativa 1 (Post 1/1) ───
+2026-12-02 04:22:36,426 INFO __main__ - [Tentativa 1 (Post 1/1)] Usando trending topic: New drug burns fat even on a diet packed with fat and sugar
+2026-12-02 04:22:36,427 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#1 rodada=1 enviando...
+2026-12-02 04:22:50,897 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#1 rodada=1 OK finishReason=STOP len_chars=8237
+2026-12-02 04:22:51,128 INFO src.app.duplicate_checker - Indexed post: feel-more-energized-new-drug-burns-fat-even-on-a-diet-packed (Total: 234)
+2026-12-02 04:22:51,131 INFO src.app.pinterest_seo - [PinterestSEO] Gerados 3 pins para 'Feel More Energized with This ': [1] How Cellular Energy Works | [2] Feeling Sluggish? Optimiz | [3] Science-Backed Ways to Bo
+2026-12-02 04:22:53,246 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-02_pins.csv com 8 keywords
+2026-12-02 04:22:53,248 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'How Cellular Energy Works: Fat Burning & Minerals' (intent=guide)
+2026-12-02 04:22:55,790 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-02_pins.csv com 8 keywords
+2026-12-02 04:22:55,792 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Feeling Sluggish? Optimize Your Metabolism Daily' (intent=mistakes)
+2026-12-02 04:22:57,586 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-02_pins.csv com 8 keywords
+2026-12-02 04:22:57,588 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Science-Backed Ways to Boost Energy and Metabolism' (intent=list)
+2026-12-02 04:22:57,588 INFO __main__ - [Tentativa 1 (Post 1/1)] ✓ Publicado com sucesso: 'Feel More Energized with This Daily New Drug Burns Fat Even On A Diet Packed' | 3 Pins gerados
