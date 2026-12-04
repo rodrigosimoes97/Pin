@@ -1,12 +1,42 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
-    <title>Practical US Health Notes — Gut Health &amp; Digestion</title>
+    <title> — Gut Health &amp; Digestion</title>
     <link>https://health-ptg.pages.dev/tag/gut</link>
-    <description>Pinterest RSS feed for board 'Gut Health &amp; Digestion' on Practical US Health Notes.</description>
+    <description>Pinterest RSS feed for board 'Gut Health &amp; Digestion' on .</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 12:39:30 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:20:30 GMT</lastBuildDate>
     <generator>Pin Daily Health Content Engine</generator>
     <atom:link href="https://health-ptg.pages.dev/rss/gut.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>This Fermented Food Helps Flush Nanoplastics Naturally</title>
+      <link>https://health-ptg.pages.dev/how-fermented-food-flushes-nanoplastics?utm_source=pinterest&amp;utm_medium=organic_social&amp;utm_campaign=how-fermented-food-flushes-nanoplastics&amp;utm_content=pin_seo_search</link>
+      <guid isPermaLink="false">https://health-ptg.pages.dev/how-fermented-food-flushes-nanoplastics?utm_source=pinterest&amp;utm_medium=organic_social&amp;utm_campaign=how-fermented-food-flushes-nanoplastics&amp;utm_content=pin_seo_search</guid>
+      <pubDate>Fri, 04 Dec 2026 00:20:30 GMT</pubDate>
+      <description>Explore how this popular fermented food could help flush nanoplastics from your body naturally. Get simple daily action steps and scientific research. Pin this for later!</description>
+      <category>Gut Health &amp; Digestion</category>
+      <enclosure url="https://health-ptg.pages.dev/assets/pins/2026-12-04_how-fermented-food-flushes-nanoplastics_seo_search.png" length="1265210" type="image/png" />
+      <media:content url="https://health-ptg.pages.dev/assets/pins/2026-12-04_how-fermented-food-flushes-nanoplastics_seo_search.png" medium="image" type="image/png" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>Worried About Microplastics? Try This Fermented Food</title>
+      <link>https://health-ptg.pages.dev/how-fermented-food-flushes-nanoplastics?utm_source=pinterest&amp;utm_medium=organic_social&amp;utm_campaign=how-fermented-food-flushes-nanoplastics&amp;utm_content=pin_problem_solution</link>
+      <guid isPermaLink="false">https://health-ptg.pages.dev/how-fermented-food-flushes-nanoplastics?utm_source=pinterest&amp;utm_medium=organic_social&amp;utm_campaign=how-fermented-food-flushes-nanoplastics&amp;utm_content=pin_problem_solution</guid>
+      <pubDate>Fri, 04 Dec 2026 00:15:30 GMT</pubDate>
+      <description>Nanoplastics enter our bodies daily, but unpasteurized kimchi supports gut integrity and natural elimination. Learn how to easily add it to your daily routine today!</description>
+      <category>Gut Health &amp; Digestion</category>
+      <enclosure url="https://health-ptg.pages.dev/assets/pins/2026-12-04_how-fermented-food-flushes-nanoplastics_problem_solution.png" length="1010108" type="image/png" />
+      <media:content url="https://health-ptg.pages.dev/assets/pins/2026-12-04_how-fermented-food-flushes-nanoplastics_problem_solution.png" medium="image" type="image/png" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>Science Explains: How Kimchi Flushes Nanoplastics</title>
+      <link>https://health-ptg.pages.dev/how-fermented-food-flushes-nanoplastics?utm_source=pinterest&amp;utm_medium=organic_social&amp;utm_campaign=how-fermented-food-flushes-nanoplastics&amp;utm_content=pin_educational</link>
+      <guid isPermaLink="false">https://health-ptg.pages.dev/how-fermented-food-flushes-nanoplastics?utm_source=pinterest&amp;utm_medium=organic_social&amp;utm_campaign=how-fermented-food-flushes-nanoplastics&amp;utm_content=pin_educational</guid>
+      <pubDate>Fri, 04 Dec 2026 00:10:00 GMT</pubDate>
+      <description>Learn how probiotic bacteria in kimchi bind to environmental toxins and reinforce your gut barrier. Read the full evidence-based guide to optimize your gut health!</description>
+      <category>Gut Health &amp; Digestion</category>
+      <enclosure url="https://health-ptg.pages.dev/assets/pins/2026-12-04_how-fermented-food-flushes-nanoplastics_educational.png" length="1366277" type="image/png" />
+      <media:content url="https://health-ptg.pages.dev/assets/pins/2026-12-04_how-fermented-food-flushes-nanoplastics_educational.png" medium="image" type="image/png" width="1000" height="1500" />
+    </item>
   </channel>
 </rss>

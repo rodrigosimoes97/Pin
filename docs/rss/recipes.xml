@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
-    <title>Practical US Health Notes — Healthy Recipes &amp; Meal Prep</title>
+    <title> — Healthy Recipes &amp; Meal Prep</title>
     <link>https://health-ptg.pages.dev/tag/recipes</link>
-    <description>Pinterest RSS feed for board 'Healthy Recipes &amp; Meal Prep' on Practical US Health Notes.</description>
+    <description>Pinterest RSS feed for board 'Healthy Recipes &amp; Meal Prep' on .</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 12:39:30 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 13:01:58 GMT</lastBuildDate>
     <generator>Pin Daily Health Content Engine</generator>
     <atom:link href="https://health-ptg.pages.dev/rss/recipes.xml" rel="self" type="application/rss+xml" />
   </channel>

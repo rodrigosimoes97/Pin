@@ -84293,3 +84293,26 @@ NameError: name 'post_link' is not defined
 2026-12-03 09:08:14,345 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-03_pins.csv com 8 keywords
 2026-12-03 09:08:14,347 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Vitamin B12 For Healthy Aging: Key Benefits & Actionable Steps' (intent=list)
 2026-12-03 09:08:14,347 INFO __main__ - [Tentativa 3 (Post 1/1)] ✓ Publicado com sucesso: 'Vitamin B12 May Be Far More Important For Healthy Aging Than We Thought' | 3 Pins gerados
+2026-12-04 13:01:26,375 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-12-04 13:01:26,415 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-12-04 13:01:26,557 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-04 13:01:26,597 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-04 13:01:26,651 INFO httpx2 - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-12-04 13:01:26,671 INFO __main__ - Buscando trending topics para USA...
+2026-12-04 13:01:27,031 WARNING src.app.trend_research - Failed to fetch Google Trends (404/Error): The request failed: Google returned a response with code 404. Moving to fallbacks.
+2026-12-04 13:01:30,675 INFO src.app.trend_research - Gathered 15 unique trending topics.
+2026-12-04 13:01:30,676 INFO __main__ - ═══ INICIANDO RUN DIÁRIO (Meta: 1 posts/dia | Até 6 tentativas) ═══
+2026-12-04 13:01:30,677 INFO __main__ - ─── Tentativa 1 (Post 1/1) ───
+2026-12-04 13:01:30,677 INFO __main__ - [Tentativa 1 (Post 1/1)] Usando trending topic: This popular fermented food could help flush nanoplastics from your body
+2026-12-04 13:01:30,677 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#1 rodada=1 enviando...
+2026-12-04 13:01:51,889 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#1 rodada=1 OK finishReason=STOP len_chars=7676
+2026-12-04 13:01:52,101 INFO src.app.duplicate_checker - Indexed post: how-fermented-food-flushes-nanoplastics (Total: 236)
+2026-12-04 13:01:52,103 INFO src.app.pinterest_seo - [PinterestSEO] Gerados 3 pins para 'How This Fermented Food Helps ': [1] Science Explains: How Kim | [2] Worried About Microplasti | [3] This Fermented Food Helps
+2026-12-04 13:01:54,681 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-04_pins.csv com 8 keywords
+2026-12-04 13:01:54,682 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Science Explains: How Kimchi Flushes Nanoplastics' (intent=guide)
+2026-12-04 13:01:56,097 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-04_pins.csv com 8 keywords
+2026-12-04 13:01:56,217 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Worried About Microplastics? Try This Fermented Food' (intent=mistakes)
+2026-12-04 13:01:58,127 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-04_pins.csv com 8 keywords
+2026-12-04 13:01:58,247 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'This Fermented Food Helps Flush Nanoplastics Naturally' (intent=list)
+2026-12-04 13:01:58,247 INFO __main__ - [Tentativa 1 (Post 1/1)] ✓ Publicado com sucesso: 'How This Fermented Food Helps Flush Nanoplastics Naturally' | 3 Pins gerados
+2026-12-04 13:01:58,708 INFO src.app.pinterest_rss - [PinterestRSS] Feeds atualizados: rss.xml (3 itens) + 11 feeds por pasta (min_date=2026-12-04)
