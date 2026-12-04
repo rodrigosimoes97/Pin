@@ -2,6 +2,13 @@
 /sitemap.xml
   Content-Type: application/xml; charset=utf-8
 
+# RSS feeds headers
+/rss.xml
+  Content-Type: application/rss+xml; charset=utf-8
+
+/rss/*
+  Content-Type: application/rss+xml; charset=utf-8
+
 # Security and SEO headers for all pages
 /*
   X-Content-Type-Options: nosniff

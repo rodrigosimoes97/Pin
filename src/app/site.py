@@ -847,6 +847,7 @@ def _write_index(
 <meta name='google-site-verification' content='google6133bcf6ce3a132f'>
 {_google_analytics()}
 <link rel='canonical' href='{public_base}/'>
+<link rel='alternate' type='application/rss+xml' title='{escape(site_title)} RSS Feed' href='{public_base}/rss.xml'>
 <meta property='og:type' content='website'>
 <meta property='og:title' content='{escape(site_title)}'>
 <meta property='og:description' content='Practical US health guides on sleep, gut, stress and habits.'>
@@ -1054,6 +1055,7 @@ def _write_tag_pages(
 <meta name='description' content='{escape(intro)}'>
 <meta name='robots' content='index,follow'>
 <link rel='canonical' href='{public_base}/tag/{escape(tag)}'>
+<link rel='alternate' type='application/rss+xml' title='{escape(tag.replace("-"," ").title())} RSS Feed' href='{public_base}/rss/{escape(tag)}.xml'>
 <meta property='og:type' content='website'>
 <meta property='og:title' content='{escape(tag.replace("-"," ").title())} | {escape(site_title)}'>
 <meta property='og:description' content='{escape(intro)}'>

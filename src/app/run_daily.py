@@ -16,6 +16,7 @@ from .gemini_client import GeminiClient
 from .images import create_pinterest_image, fetch_hero_image
 from .pinterest_api import create_pin
 from .pinterest_drafts import write_draft_pack, PINTEREST_BEST_HOURS_US
+from .pinterest_rss import generate_pinterest_rss_feeds
 from .site import publish_post
 from .state import load_state, save_state
 from .titles import _local_title_hint
@@ -509,6 +510,16 @@ def main() -> None:
         }
     )
     save_state(state_path, state)
+
+    try:
+        generate_pinterest_rss_feeds(
+            repo_root=settings.repo_root,
+            base_url=settings.base_url,
+            site_title=settings.site_title,
+            verify_media_exists=True,
+        )
+    except Exception:
+        LOG.exception("Falha ao atualizar feeds RSS do Pinterest")
 
     # Exibe resumo detalhado
     _write_execution_summary(
