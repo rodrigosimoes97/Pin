@@ -84316,3 +84316,26 @@ NameError: name 'post_link' is not defined
 2026-12-04 13:01:58,247 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'This Fermented Food Helps Flush Nanoplastics Naturally' (intent=list)
 2026-12-04 13:01:58,247 INFO __main__ - [Tentativa 1 (Post 1/1)] ✓ Publicado com sucesso: 'How This Fermented Food Helps Flush Nanoplastics Naturally' | 3 Pins gerados
 2026-12-04 13:01:58,708 INFO src.app.pinterest_rss - [PinterestRSS] Feeds atualizados: rss.xml (3 itens) + 11 feeds por pasta (min_date=2026-12-04)
+2026-12-04 15:54:32,225 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-12-04 15:54:32,261 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-12-04 15:54:32,479 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-04 15:54:32,523 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-04 15:54:32,588 INFO httpx2 - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-12-04 15:54:32,624 INFO __main__ - Buscando trending topics para USA...
+2026-12-04 15:54:32,908 WARNING src.app.trend_research - Failed to fetch Google Trends (404/Error): The request failed: Google returned a response with code 404. Moving to fallbacks.
+2026-12-04 15:54:35,490 INFO src.app.trend_research - Gathered 15 unique trending topics.
+2026-12-04 15:54:35,492 INFO __main__ - ═══ INICIANDO RUN DIÁRIO (Meta: 1 posts/dia | Até 6 tentativas) ═══
+2026-12-04 15:54:35,493 INFO __main__ - ─── Tentativa 1 (Post 1/1) ───
+2026-12-04 15:54:35,493 INFO __main__ - [Tentativa 1 (Post 1/1)] Usando trending topic: A common vitamin could help fight fatty liver disease at its roots
+2026-12-04 15:54:35,493 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#1 rodada=1 enviando...
+2026-12-04 15:54:48,222 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#1 rodada=1 OK finishReason=STOP len_chars=9286
+2026-12-04 15:54:48,454 INFO src.app.duplicate_checker - Indexed post: a-common-vitamin-could-help-fight-fatty-liver-disease-at-its-roots (Total: 237)
+2026-12-04 15:54:48,458 INFO src.app.pinterest_seo - [PinterestSEO] Gerados 3 pins para 'A Common Vitamin Could Help Fi': [1] Science Explains: Vitamin | [2] Struggling with Fatty Liv | [3] A Common Vitamin Could He
+2026-12-04 15:54:52,103 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-04_pins.csv com 8 keywords
+2026-12-04 15:54:52,106 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Science Explains: Vitamin E for Metabolic Liver Support' (intent=guide)
+2026-12-04 15:54:55,044 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-04_pins.csv com 8 keywords
+2026-12-04 15:54:55,046 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Struggling with Fatty Liver? Try This Daily Vitamin Habit' (intent=mistakes)
+2026-12-04 15:54:57,506 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-04_pins.csv com 8 keywords
+2026-12-04 15:54:57,508 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'A Common Vitamin Could Help Fight Fatty Liver Disease At Its Roots' (intent=list)
+2026-12-04 15:54:57,508 INFO __main__ - [Tentativa 1 (Post 1/1)] ✓ Publicado com sucesso: 'A Common Vitamin Could Help Fight Fatty Liver Disease At Its Roots' | 3 Pins gerados
+2026-12-04 15:54:57,514 INFO src.app.pinterest_rss - [PinterestRSS] Feeds atualizados: rss.xml (6 itens) + 11 feeds por pasta (min_date=2026-12-04)

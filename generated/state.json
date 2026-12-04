@@ -1,8 +1,7 @@
 {
-  "runs": 243,
+  "runs": 244,
   "offer_runs": 21,
   "recent_topics": [
-    "scientists-reveal-why-some-workout-recovery-tricks",
     "your-gut-bacteria-could-be-changing-how-many-calor",
     "scientists-discover-how-deep-sleep-builds-muscle-b",
     "massive-study-of-460-000-people-challenges-ultra-p",
@@ -51,10 +50,10 @@
     "yale-scientists-may-have-found-a-shortcut-to-the-a",
     "new-drug-burns-fat-even-on-a-diet-packed-with-fat-",
     "vitamin-b12-may-be-far-more-important-for-healthy-",
-    "this-popular-fermented-food-could-help-flush-nanop"
+    "this-popular-fermented-food-could-help-flush-nanop",
+    "a-common-vitamin-could-help-fight-fatty-liver-dise"
   ],
   "recent_slugs": [
-    "obesity-immune-memory-impact",
     "coffees-bone-busting-secret-study-link",
     "biohacking-sleep-deeper-rest-optimal-health",
     "popular-sugar-substitutes-secret-health-hazard",
@@ -153,11 +152,11 @@
     "yale-scientists-may-have-found-a-shortcut-to-the-anti-aging-benefits-of-eating-l",
     "feel-more-energized-new-drug-burns-fat-even-on-a-diet-packed",
     "vitamin-b12-may-be-far-more-important-for-healthy-aging-than-we-thought",
-    "how-fermented-food-flushes-nanoplastics"
+    "how-fermented-food-flushes-nanoplastics",
+    "a-common-vitamin-could-help-fight-fatty-liver-disease-at-its-roots"
   ],
   "last_run": "2026-12-04",
   "recent_tags": [
-    "healthy-habits",
     "gut",
     "sleep",
     "gut",
@@ -206,7 +205,8 @@
     "longevity",
     "health",
     "longevity",
-    "gut"
+    "gut",
+    "health"
   ],
   "tag_counts": {
     "sleep": 31,
@@ -219,7 +219,7 @@
     "anti-inflammatory": 12,
     "home-workouts": 10,
     "weight": 26,
-    "health": 62
+    "health": 63
   },
   "topic_rotation": {
     "sleep": 33,
@@ -230,12 +230,11 @@
     "recipes": 41,
     "anti-inflammatory": 11,
     "home-workouts": 18,
-    "weight": 40,
+    "weight": 41,
     "mental-wellness": 5,
     "health": 25
   },
   "recent_titles": [
-    "High Protein Breakfast Guide for Ultra-Busy Mornings",
     "Vitamin C Linked To Fewer Deaths In Blood Disorder Trial: Key Steps",
     "Not All Trans Fats Are Bad, Major Review Finds: Daily Energy",
     "A Realistic Feeding Our Gut Microbiome For Better Health Plan",
@@ -294,6 +293,7 @@
     "Yale Scientists May Have Found A Shortcut To Anti-Aging Benefits",
     "Feel More Energized with This Daily New Drug Burns Fat Even On A Diet Packed",
     "Vitamin B12 May Be Far More Important For Healthy Aging Than We Thought",
-    "How This Fermented Food Helps Flush Nanoplastics Naturally"
+    "How This Fermented Food Helps Flush Nanoplastics Naturally",
+    "A Common Vitamin Could Help Fight Fatty Liver Disease At Its Roots"
   ]
 }
