@@ -84339,3 +84339,32 @@ NameError: name 'post_link' is not defined
 2026-12-04 15:54:57,508 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'A Common Vitamin Could Help Fight Fatty Liver Disease At Its Roots' (intent=list)
 2026-12-04 15:54:57,508 INFO __main__ - [Tentativa 1 (Post 1/1)] ✓ Publicado com sucesso: 'A Common Vitamin Could Help Fight Fatty Liver Disease At Its Roots' | 3 Pins gerados
 2026-12-04 15:54:57,514 INFO src.app.pinterest_rss - [PinterestRSS] Feeds atualizados: rss.xml (6 itens) + 11 feeds por pasta (min_date=2026-12-04)
+2026-12-05 16:20:57,596 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-12-05 16:20:57,684 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-12-05 16:20:57,908 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-05 16:20:58,007 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-05 16:20:58,117 INFO httpx2 - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-12-05 16:20:58,144 INFO __main__ - Buscando trending topics para USA...
+2026-12-05 16:20:58,283 WARNING src.app.trend_research - Failed to fetch Google Trends (404/Error): The request failed: Google returned a response with code 404. Moving to fallbacks.
+2026-12-05 16:21:01,330 INFO src.app.trend_research - Gathered 15 unique trending topics.
+2026-12-05 16:21:01,332 INFO __main__ - ═══ INICIANDO RUN DIÁRIO (Meta: 1 posts/dia | Até 6 tentativas) ═══
+2026-12-05 16:21:01,332 INFO __main__ - ─── Tentativa 1 (Post 1/1) ───
+2026-12-05 16:21:01,332 INFO __main__ - [Tentativa 1 (Post 1/1)] Usando trending topic: Popular brain-boosting supplement ingredient linked to shorter lifespan in men
+2026-12-05 16:21:01,332 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#1 rodada=1 enviando...
+2026-12-05 16:21:10,149 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#1 rodada=1 OK finishReason=STOP len_chars=9504
+2026-12-05 16:21:10,227 WARNING __main__ - [Tentativa 1 (Post 1/1)] Artigo descartado por similaridade excessiva com post anterior (sobreposição: 0.9%)
+2026-12-05 16:21:10,227 WARNING __main__ - [Tentativa 1 (Post 1/1)] Tentativa descartada sem publicação.
+2026-12-05 16:21:10,227 INFO __main__ - ─── Tentativa 2 (Post 1/1) ───
+2026-12-05 16:21:10,227 INFO __main__ - [Tentativa 2 (Post 1/1)] Usando trending topic: How to Get the Benefit of Fasting During Chemotherapy… Without Actually Fasting
+2026-12-05 16:21:10,227 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#1 rodada=1 enviando...
+2026-12-05 16:21:19,595 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#1 rodada=1 OK finishReason=STOP len_chars=8131
+2026-12-05 16:21:19,760 INFO src.app.duplicate_checker - Indexed post: fasting-mimicking-diet-during-chemotherapy (Total: 238)
+2026-12-05 16:21:19,763 INFO src.app.pinterest_seo - [PinterestSEO] Gerados 3 pins para 'How To Get The Benefit Of Fast': [1] Science of Fasting-Mimick | [2] Can't Fast During Chemo?  | [3] How To Get Fasting Benefi
+2026-12-05 16:21:22,926 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-05_pins.csv com 8 keywords
+2026-12-05 16:21:22,928 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Science of Fasting-Mimicking Diets in Chemo' (intent=guide)
+2026-12-05 16:21:25,467 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-05_pins.csv com 8 keywords
+2026-12-05 16:21:25,586 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Can't Fast During Chemo? Try This Safe Alternative' (intent=mistakes)
+2026-12-05 16:21:28,179 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-05_pins.csv com 8 keywords
+2026-12-05 16:21:28,181 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'How To Get Fasting Benefits Without Fasting' (intent=list)
+2026-12-05 16:21:28,181 INFO __main__ - [Tentativa 2 (Post 1/1)] ✓ Publicado com sucesso: 'How To Get The Benefit Of Fasting During Chemotherapy… Without Fasting' | 3 Pins gerados
+2026-12-05 16:21:28,187 INFO src.app.pinterest_rss - [PinterestRSS] Feeds atualizados: rss.xml (9 itens) + 11 feeds por pasta (min_date=2026-12-04)
