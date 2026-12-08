@@ -84414,3 +84414,26 @@ NameError: name 'post_link' is not defined
 2026-12-07 20:45:39,682 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Popular Sleep Supplement Linked To Heart Risk: 4 Solutions' (intent=list)
 2026-12-07 20:45:39,682 INFO __main__ - [Tentativa 1 (Post 1/1)] ✓ Publicado com sucesso: 'Popular Sleep Supplement Linked To A 90% Higher Risk Of Heart Failure' | 3 Pins gerados
 2026-12-07 20:45:39,690 INFO src.app.pinterest_rss - [PinterestRSS] Feeds atualizados: rss.xml (15 itens) + 11 feeds por pasta (min_date=2026-12-04)
+2026-12-08 19:30:11,053 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-12-08 19:30:11,075 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-12-08 19:30:11,283 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-08 19:30:11,302 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-08 19:30:11,365 INFO httpx2 - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-12-08 19:30:11,400 INFO __main__ - Buscando trending topics para USA...
+2026-12-08 19:30:11,476 WARNING src.app.trend_research - Failed to fetch Google Trends (404/Error): The request failed: Google returned a response with code 404. Moving to fallbacks.
+2026-12-08 19:30:14,470 INFO src.app.trend_research - Gathered 15 unique trending topics.
+2026-12-08 19:30:14,472 INFO __main__ - ═══ INICIANDO RUN DIÁRIO (Meta: 1 posts/dia | Até 6 tentativas) ═══
+2026-12-08 19:30:14,472 INFO __main__ - ─── Tentativa 1 (Post 1/1) ───
+2026-12-08 19:30:14,472 INFO __main__ - [Tentativa 1 (Post 1/1)] Usando trending topic: People with dementia who carry extra weight may live longer
+2026-12-08 19:30:14,472 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#1 rodada=1 enviando...
+2026-12-08 19:30:36,013 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#1 rodada=1 OK finishReason=STOP len_chars=8136
+2026-12-08 19:30:36,260 INFO src.app.duplicate_checker - Indexed post: people-with-dementia-who-carry-extra-weight-may-live-longer (Total: 241)
+2026-12-08 19:30:36,263 INFO src.app.pinterest_seo - [PinterestSEO] Gerados 3 pins para 'People With Dementia Who Carry': [1] The Science: Why Extra We | [2] Stopping Dementia Weight  | [3] People With Dementia Who 
+2026-12-08 19:30:39,046 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-08_pins.csv com 8 keywords
+2026-12-08 19:30:39,049 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'The Science: Why Extra Weight May Support Dementia Longevity' (intent=guide)
+2026-12-08 19:30:41,271 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-08_pins.csv com 8 keywords
+2026-12-08 19:30:41,274 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Stopping Dementia Weight Loss: A Simple Nutrition Strategy' (intent=mistakes)
+2026-12-08 19:30:44,432 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-08_pins.csv com 8 keywords
+2026-12-08 19:30:44,435 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'People With Dementia Who Carry Extra Weight May Live Longer: Guide' (intent=list)
+2026-12-08 19:30:44,435 INFO __main__ - [Tentativa 1 (Post 1/1)] ✓ Publicado com sucesso: 'People With Dementia Who Carry Extra Weight May Live Longer' | 3 Pins gerados
+2026-12-08 19:30:44,445 INFO src.app.pinterest_rss - [PinterestRSS] Feeds atualizados: rss.xml (18 itens) + 11 feeds por pasta (min_date=2026-12-04)
