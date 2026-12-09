@@ -84437,3 +84437,26 @@ NameError: name 'post_link' is not defined
 2026-12-08 19:30:44,435 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'People With Dementia Who Carry Extra Weight May Live Longer: Guide' (intent=list)
 2026-12-08 19:30:44,435 INFO __main__ - [Tentativa 1 (Post 1/1)] ✓ Publicado com sucesso: 'People With Dementia Who Carry Extra Weight May Live Longer' | 3 Pins gerados
 2026-12-08 19:30:44,445 INFO src.app.pinterest_rss - [PinterestRSS] Feeds atualizados: rss.xml (18 itens) + 11 feeds por pasta (min_date=2026-12-04)
+2026-12-09 22:23:45,694 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-12-09 22:23:45,774 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-12-09 22:23:46,045 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-09 22:23:46,126 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-09 22:23:46,234 INFO httpx2 - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-12-09 22:23:46,270 INFO __main__ - Buscando trending topics para USA...
+2026-12-09 22:23:46,504 WARNING src.app.trend_research - Failed to fetch Google Trends (404/Error): The request failed: Google returned a response with code 404. Moving to fallbacks.
+2026-12-09 22:23:50,121 INFO src.app.trend_research - Gathered 14 unique trending topics.
+2026-12-09 22:23:50,123 INFO __main__ - ═══ INICIANDO RUN DIÁRIO (Meta: 1 posts/dia | Até 6 tentativas) ═══
+2026-12-09 22:23:50,123 INFO __main__ - ─── Tentativa 1 (Post 1/1) ───
+2026-12-09 22:23:50,124 INFO __main__ - [Tentativa 1 (Post 1/1)] Usando trending topic: Scientists discover a surprising source of protein we’ve been throwing away
+2026-12-09 22:23:50,124 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#1 rodada=1 enviando...
+2026-12-09 22:24:05,328 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#1 rodada=1 OK finishReason=STOP len_chars=8122
+2026-12-09 22:24:05,548 INFO src.app.duplicate_checker - Indexed post: what-nobody-tells-you-about-scientists-discover-a-surprising-source-of-protein-w (Total: 242)
+2026-12-09 22:24:05,552 INFO src.app.pinterest_seo - [PinterestSEO] Gerados 3 pins para 'What Nobody Tells You About Sc': [1] The Forgotten Protein Sou | [2] Tired of Waste? Use This  | [3] Top Healthy Habits Ideas 
+2026-12-09 22:24:09,079 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-09_pins.csv com 8 keywords
+2026-12-09 22:24:09,082 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'The Forgotten Protein Source Scientists Are Unlocking' (intent=guide)
+2026-12-09 22:24:11,285 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-09_pins.csv com 8 keywords
+2026-12-09 22:24:11,287 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Tired of Waste? Use This Discarded Protein Source' (intent=mistakes)
+2026-12-09 22:24:14,165 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-09_pins.csv com 8 keywords
+2026-12-09 22:24:14,168 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Top Healthy Habits Ideas for Everyday Wellness' (intent=list)
+2026-12-09 22:24:14,168 INFO __main__ - [Tentativa 1 (Post 1/1)] ✓ Publicado com sucesso: 'What Nobody Tells You About Scientists Discover A Surprising Source Of Protein We'Ve Been Throwing Away' | 3 Pins gerados
+2026-12-09 22:24:14,180 INFO src.app.pinterest_rss - [PinterestRSS] Feeds atualizados: rss.xml (21 itens) + 11 feeds por pasta (min_date=2026-12-04)
