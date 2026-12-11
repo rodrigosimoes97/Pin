@@ -84460,3 +84460,26 @@ NameError: name 'post_link' is not defined
 2026-12-09 22:24:14,168 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Top Healthy Habits Ideas for Everyday Wellness' (intent=list)
 2026-12-09 22:24:14,168 INFO __main__ - [Tentativa 1 (Post 1/1)] ✓ Publicado com sucesso: 'What Nobody Tells You About Scientists Discover A Surprising Source Of Protein We'Ve Been Throwing Away' | 3 Pins gerados
 2026-12-09 22:24:14,180 INFO src.app.pinterest_rss - [PinterestRSS] Feeds atualizados: rss.xml (21 itens) + 11 feeds por pasta (min_date=2026-12-04)
+2026-12-11 00:02:11,832 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-12-11 00:02:11,852 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-12-11 00:02:12,066 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-11 00:02:12,088 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-11 00:02:12,139 INFO httpx2 - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-12-11 00:02:12,175 INFO __main__ - Buscando trending topics para USA...
+2026-12-11 00:02:12,309 WARNING src.app.trend_research - Failed to fetch Google Trends (404/Error): The request failed: Google returned a response with code 404. Moving to fallbacks.
+2026-12-11 00:02:16,582 INFO src.app.trend_research - Gathered 14 unique trending topics.
+2026-12-11 00:02:16,585 INFO __main__ - ═══ INICIANDO RUN DIÁRIO (Meta: 1 posts/dia | Até 6 tentativas) ═══
+2026-12-11 00:02:16,585 INFO __main__ - ─── Tentativa 1 (Post 1/1) ───
+2026-12-11 00:02:16,586 INFO __main__ - [Tentativa 1 (Post 1/1)] Usando trending topic: Our obsession with perfect sleep may be what’s keeping us awake
+2026-12-11 00:02:16,586 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#1 rodada=1 enviando...
+2026-12-11 00:02:29,918 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#1 rodada=1 OK finishReason=STOP len_chars=8302
+2026-12-11 00:02:30,158 INFO src.app.duplicate_checker - Indexed post: our-obsession-with-perfect-sleep-may-be-what-s-keeping-us-awake (Total: 243)
+2026-12-11 00:02:30,161 INFO src.app.pinterest_seo - [PinterestSEO] Gerados 3 pins para 'Why Our Obsession With Perfect': [1] The Science of Orthosomni | [2] Can't Sleep? Stop Obsessi | [3] Science-Backed Sleep Tips
+2026-12-11 00:02:32,826 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-11_pins.csv com 8 keywords
+2026-12-11 00:02:32,829 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'The Science of Orthosomnia: Why Tracking Sleep Disrupts Rest' (intent=guide)
+2026-12-11 00:02:37,117 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-11_pins.csv com 8 keywords
+2026-12-11 00:02:37,120 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Can't Sleep? Stop Obsessing Over 8 Hours of Rest' (intent=mistakes)
+2026-12-11 00:02:39,488 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-11_pins.csv com 8 keywords
+2026-12-11 00:02:39,493 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Science-Backed Sleep Tips: Overcoming Sleep Anxiety' (intent=list)
+2026-12-11 00:02:39,493 INFO __main__ - [Tentativa 1 (Post 1/1)] ✓ Publicado com sucesso: 'Why Our Obsession With Perfect Sleep May Be What’s Keeping Us Awake' | 3 Pins gerados
+2026-12-11 00:02:39,504 INFO src.app.pinterest_rss - [PinterestRSS] Feeds atualizados: rss.xml (24 itens) + 11 feeds por pasta (min_date=2026-12-04)
