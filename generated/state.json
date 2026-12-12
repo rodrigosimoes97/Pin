@@ -1,8 +1,7 @@
 {
-  "runs": 250,
+  "runs": 251,
   "offer_runs": 21,
   "recent_topics": [
-    "scientists-discover-a-surprising-link-between-vita",
     "millions-take-fish-oil-for-brain-health-a-two-year",
     "yoga-put-to-the-test-what-the-science-really-shows",
     "desperate-for-heart-surgery-for-their-baby-a-famil",
@@ -51,10 +50,10 @@
     "popular-sleep-supplement-linked-to-a-90-higher-ris",
     "people-with-dementia-who-carry-extra-weight-may-li",
     "scientists-discover-a-surprising-source-of-protein",
-    "our-obsession-with-perfect-sleep-may-be-what-s-kee"
+    "our-obsession-with-perfect-sleep-may-be-what-s-kee",
+    "the-next-big-weight-loss-drug-is-already-raising-u"
   ],
   "recent_slugs": [
-    "popular-brain-supplement-linked-to-shorter-lifespan-in-men",
     "compound-in-blueberries-may-help-muscle-cells-burn-excess-fat",
     "3-practical-ways-pediatric-hospital-shortages-stress",
     "scientists-discover-strange-link-between-low-vitamin-d-and-pain",
@@ -153,11 +152,11 @@
     "popular-sleep-supplement-linked-to-a-90-percent-higher-risk-of-heart-failure",
     "people-with-dementia-who-carry-extra-weight-may-live-longer",
     "what-nobody-tells-you-about-scientists-discover-a-surprising-source-of-protein-w",
-    "our-obsession-with-perfect-sleep-may-be-what-s-keeping-us-awake"
+    "our-obsession-with-perfect-sleep-may-be-what-s-keeping-us-awake",
+    "next-big-weight-loss-drug-unexpected-safety-questions"
   ],
-  "last_run": "2026-12-11",
+  "last_run": "2026-12-12",
   "recent_tags": [
-    "longevity",
     "healthy-habits",
     "healthy-habits",
     "health",
@@ -206,7 +205,8 @@
     "sleep",
     "longevity",
     "healthy-habits",
-    "sleep"
+    "sleep",
+    "weight"
   ],
   "tag_counts": {
     "sleep": 33,
@@ -218,7 +218,7 @@
     "recipes": 10,
     "anti-inflammatory": 12,
     "home-workouts": 10,
-    "weight": 26,
+    "weight": 27,
     "health": 64
   },
   "topic_rotation": {
@@ -230,12 +230,11 @@
     "recipes": 42,
     "anti-inflammatory": 11,
     "home-workouts": 18,
-    "weight": 42,
+    "weight": 43,
     "mental-wellness": 5,
     "health": 26
   },
   "recent_titles": [
-    "Popular Weight Loss Drugs Linked To A Surprising Fingernail Problem",
     "Eating Olive Oil Before Carbs Has A Surprising Effect On Blood Sugar",
     "Stop Overcomplicating Why Don\u2019t Health Insurers Promote A Healthier Diet?",
     "Scientists Reveal Why Some Workout Recovery Tricks Can Backfire",
@@ -294,6 +293,7 @@
     "Popular Sleep Supplement Linked To A 90% Higher Risk Of Heart Failure",
     "People With Dementia Who Carry Extra Weight May Live Longer",
     "What Nobody Tells You About Scientists Discover A Surprising Source Of Protein We'Ve Been Throwing Away",
-    "Why Our Obsession With Perfect Sleep May Be What\u2019s Keeping Us Awake"
+    "Why Our Obsession With Perfect Sleep May Be What\u2019s Keeping Us Awake",
+    "Why The Next Big Weight-Loss Drug Is Already Raising Unexpected Safety Questions"
   ]
 }
