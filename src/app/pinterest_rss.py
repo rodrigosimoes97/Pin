@@ -384,6 +384,7 @@ def generate_pinterest_rss_feeds(
     clean_base = (base_url or PUBLIC_BASE_URL).strip().rstrip("/")
     if "github.io" in clean_base.lower() or not clean_base:
         clean_base = PUBLIC_BASE_URL
+    clean_site_title = (site_title or "").strip() or DEFAULT_SITE_TITLE
 
     docs_dir = repo_root / "docs"
     pinterest_dir = repo_root / "generated" / "pinterest"
@@ -407,9 +408,9 @@ def generate_pinterest_rss_feeds(
     # 1. Global RSS feed (/rss.xml)
     global_xml = build_rss_xml(
         items=items,
-        channel_title=f"{site_title} — Pinterest Pins Feed",
+        channel_title=f"{clean_site_title} — Pinterest Pins Feed",
         channel_link=f"{clean_base}/",
-        channel_description=f"Automated Pinterest RSS feed for {site_title} (pins from {config.min_date} onward).",
+        channel_description=f"Automated Pinterest RSS feed for {clean_site_title} (pins from {config.min_date} onward).",
         self_feed_url=f"{clean_base}/rss.xml",
         max_items=config.max_items,
         last_build_dt=items[0]["pub_dt"] if items else now_utc,
@@ -423,9 +424,9 @@ def generate_pinterest_rss_feeds(
         tag_items = [item for item in items if item["tag"] == tag]
         tag_xml = build_rss_xml(
             items=tag_items,
-            channel_title=f"{site_title} — {board_name}",
+            channel_title=f"{clean_site_title} — {board_name}",
             channel_link=f"{clean_base}/tag/{tag}",
-            channel_description=f"Pinterest RSS feed for board '{board_name}' on {site_title}.",
+            channel_description=f"Pinterest RSS feed for board '{board_name}' on {clean_site_title}.",
             self_feed_url=f"{clean_base}/rss/{tag}.xml",
             max_items=config.max_items,
             last_build_dt=tag_items[0]["pub_dt"] if tag_items else now_utc,

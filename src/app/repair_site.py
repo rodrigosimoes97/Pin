@@ -160,7 +160,7 @@ def main() -> None:
     import os
     base_url = (os.getenv("BASE_URL") or base_url or "https://health-ptg.pages.dev").strip().rstrip("/")
 
-    site_title = (os.getenv("SITE_TITLE") or "Practical US Health Notes").strip()
+    site_title = (os.getenv("SITE_TITLE") or "").strip() or "Practical US Health Notes"
 
     # write_site_state regenerates index/tag/sitemap/robots
     site_mod.write_site_state(docs_dir, base_url, site_title, filtered)

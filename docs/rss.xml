@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
-    <title> — Pinterest Pins Feed</title>
+    <title>Practical US Health Notes — Pinterest Pins Feed</title>
     <link>https://health-ptg.pages.dev/</link>
-    <description>Automated Pinterest RSS feed for  (pins from 2026-12-04 onward).</description>
+    <description>Automated Pinterest RSS feed for Practical US Health Notes (pins from 2026-12-04 onward).</description>
     <language>en-us</language>
     <lastBuildDate>Sun, 13 Dec 2026 00:20:30 GMT</lastBuildDate>
     <generator>Pin Daily Health Content Engine</generator>

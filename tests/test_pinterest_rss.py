@@ -271,6 +271,26 @@ class TestPinterestRSS(unittest.TestCase):
         self.assertIn("/rss.xml", headers_text)
         self.assertIn("application/rss+xml", headers_text)
 
+    def test_empty_site_title_falls_back_to_default_site_title(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            for blank_title in ("", "   "):
+                generate_pinterest_rss_feeds(repo_root=root, site_title=blank_title)
+                rss_tree = ET.parse(root / "docs" / "rss.xml")
+                self.assertEqual(
+                    rss_tree.findtext("./channel/title"),
+                    "Practical US Health Notes — Pinterest Pins Feed",
+                )
+                self.assertIn(
+                    "Practical US Health Notes",
+                    rss_tree.findtext("./channel/description") or "",
+                )
+                sleep_tree = ET.parse(root / "docs" / "rss" / "sleep.xml")
+                self.assertEqual(
+                    sleep_tree.findtext("./channel/title"),
+                    "Practical US Health Notes — Better Sleep & Rest",
+                )
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -41,11 +41,19 @@ def _load_gemini_keys() -> list[str]:
     return keys
 
 
+DEFAULT_SITE_TITLE = "Practical US Health Notes"
+
+
 def _effective_base_url() -> str:
     url = (os.getenv("BASE_URL") or "https://health-ptg.pages.dev").strip().rstrip("/")
     if "github.io" in url.lower():
         return "https://health-ptg.pages.dev"
     return url or "https://health-ptg.pages.dev"
+
+
+def _effective_site_title() -> str:
+    """Returns configured SITE_TITLE or falls back to DEFAULT_SITE_TITLE when empty."""
+    return (os.getenv("SITE_TITLE") or "").strip() or DEFAULT_SITE_TITLE
 
 
 def load_settings() -> Settings:
@@ -54,7 +62,7 @@ def load_settings() -> Settings:
         gemini_model=os.getenv("GEMINI_MODEL", "gemini-3.6-flash").strip(),
         pexels_api_key=_required("PEXELS_API_KEY"),
         base_url=_effective_base_url(),
-        site_title=os.getenv("SITE_TITLE", "Practical US Health Notes").strip(),
+        site_title=_effective_site_title(),
         timezone=os.getenv("TZ", "UTC").strip(),
         pinterest_access_token=os.getenv("PINTEREST_ACCESS_TOKEN", "").strip(),
         pinterest_board_id=os.getenv("PINTEREST_BOARD_ID", "").strip(),

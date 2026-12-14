@@ -1,0 +1,13 @@
+  • Feed geral: https://health-ptg.pages.dev/rss.xml
+  • Feeds por pasta (Boards):
+      • https://health-ptg.pages.dev/rss/sleep.xml → Better Sleep & Rest
+      • https://health-ptg.pages.dev/rss/gut.xml → Gut Health & Digestion
+      • https://health-ptg.pages.dev/rss/longevity.xml → Healthy Aging & Longevity
+      • https://health-ptg.pages.dev/rss/healthy-habits.xml → Daily Healthy Habits
+      • https://health-ptg.pages.dev/rss/stress.xml → Stress Relief & Mindfulness
+      • https://health-ptg.pages.dev/rss/recipes.xml → Healthy Recipes & Meal Prep
+      • https://health-ptg.pages.dev/rss/home-workouts.xml → Home Workouts & Fitness
+      • https://health-ptg.pages.dev/rss/weight.xml → Healthy Weight Loss Tips
+      • https://health-ptg.pages.dev/rss/anti-inflammatory.xml → Anti-Inflammatory Living
+      • https://health-ptg.pages.dev/rss/mental-wellness.xml → Mental Wellness & Self Care
+      • https://health-ptg.pages.dev/rss/health.xml → Health & Wellness

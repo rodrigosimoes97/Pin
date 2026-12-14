@@ -9,6 +9,7 @@ from html import escape
 from pathlib import Path
 
 PUBLIC_BASE_URL = "https://health-ptg.pages.dev"
+DEFAULT_SITE_TITLE = "Practical US Health Notes"
 
 # ── Tag colour map — used in hub cards & card placeholders ────────────────────
 _TAG_COLORS: dict[str, tuple[str, str]] = {
@@ -44,6 +45,7 @@ def publish_post(
     run_date: date,
 ) -> dict[str, str]:
     docs_dir.mkdir(parents=True, exist_ok=True)
+    site_title = _effective_site_title(site_title)
     posts = _load_posts(docs_dir / "posts.json")
 
     tag = post.get("tag", "health")
@@ -91,6 +93,7 @@ def write_site_state(
     posts: list[dict[str, str]],
 ) -> None:
     docs_dir.mkdir(parents=True, exist_ok=True)
+    site_title = _effective_site_title(site_title)
     assets_dir = docs_dir / "assets"
     assets_dir.mkdir(parents=True, exist_ok=True)
     (assets_dir / "style.css").write_text(_base_css(), encoding="utf-8")
@@ -113,6 +116,11 @@ def _effective_base_url(base_url: str) -> str:
     if "github.io" in url.lower():
         return PUBLIC_BASE_URL.rstrip("/")
     return url or PUBLIC_BASE_URL.rstrip("/")
+
+
+def _effective_site_title(site_title: str) -> str:
+    """Normalizes site_title, falling back to DEFAULT_SITE_TITLE when empty."""
+    return (site_title or "").strip() or DEFAULT_SITE_TITLE
 
 
 def _load_posts(path: Path) -> list[dict[str, str]]:
