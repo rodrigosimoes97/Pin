@@ -1,8 +1,7 @@
 {
-  "runs": 253,
+  "runs": 254,
   "offer_runs": 21,
   "recent_topics": [
-    "desperate-for-heart-surgery-for-their-baby-a-famil",
     "mediterranean-diet-may-boost-tiny-proteins-that-pr",
     "coffee-calories-have-jumped-nearly-40-sugar-isnt-t",
     "the-best-foods-to-fight-h-pylori",
@@ -51,10 +50,10 @@
     "our-obsession-with-perfect-sleep-may-be-what-s-kee",
     "the-next-big-weight-loss-drug-is-already-raising-u",
     "a-vitamin-b2-compound-could-unlock-a-hidden-immune",
-    "intermittent-fasting-completely-reverses-diabetes-"
+    "intermittent-fasting-completely-reverses-diabetes-",
+    "5-things-stanford-scientists-say-you-re-getting-wr"
   ],
   "recent_slugs": [
-    "scientists-discover-strange-link-between-low-vitamin-d-and-pain",
     "gantenerumab-fails-to-slow-alzheimers-memory-loss",
     "scientists-find-ozempic-may-slow-aging-itself-practical-guide",
     "stop-overcomplicating-the-corporate-playbook-behind-undermining-dietary-guidelin",
@@ -153,11 +152,11 @@
     "our-obsession-with-perfect-sleep-may-be-what-s-keeping-us-awake",
     "next-big-weight-loss-drug-unexpected-safety-questions",
     "a-vitamin-b2-compound-could-unlock-a-hidden-immune-defense-against-cancer",
-    "intermittent-fasting-completely-reverses-diabetes-in-mice-even-on-a-high-fat-die"
+    "intermittent-fasting-completely-reverses-diabetes-in-mice-even-on-a-high-fat-die",
+    "5-things-stanford-scientists-say-youre-getting-wrong-about-protein"
   ],
-  "last_run": "2026-12-13",
+  "last_run": "2026-12-15",
   "recent_tags": [
-    "health",
     "longevity",
     "healthy-habits",
     "gut",
@@ -206,6 +205,7 @@
     "sleep",
     "weight",
     "longevity",
+    "healthy-habits",
     "healthy-habits"
   ],
   "tag_counts": {
@@ -213,7 +213,7 @@
     "gut": 36,
     "mental-wellness": 25,
     "stress": 11,
-    "healthy-habits": 68,
+    "healthy-habits": 69,
     "longevity": 39,
     "recipes": 10,
     "anti-inflammatory": 12,
@@ -227,7 +227,7 @@
     "stress": 23,
     "healthy-habits": 64,
     "longevity": 34,
-    "recipes": 42,
+    "recipes": 43,
     "anti-inflammatory": 11,
     "home-workouts": 18,
     "weight": 44,
@@ -235,7 +235,6 @@
     "health": 27
   },
   "recent_titles": [
-    "Scientists Reveal Why Some Workout Recovery Tricks Can Backfire",
     "Stop Overcomplicating Your Gut Bacteria and Calorie Burn",
     "Scientists Discover How Deep Sleep Builds Muscle, Burns Fat, And Boosts The Brain",
     "Massive Study Of 460,000 People Challenges Ultra-Processed Food Cancer Fears: 4 Real Fixes",
@@ -294,6 +293,7 @@
     "Why Our Obsession With Perfect Sleep May Be What\u2019s Keeping Us Awake",
     "Why The Next Big Weight-Loss Drug Is Already Raising Unexpected Safety Questions",
     "A Vitamin B2 Compound Could Unlock A Hidden Immune Defense Against Cancer",
-    "Intermittent Fasting Completely Reverses Diabetes In Mice, Even On A High-Fat Diet: 6 Tips"
+    "Intermittent Fasting Completely Reverses Diabetes In Mice, Even On A High-Fat Diet: 6 Tips",
+    "5 Things Stanford Scientists Say You'Re Getting Wrong About Protein"
   ]
 }

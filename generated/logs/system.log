@@ -84564,3 +84564,26 @@ NameError: name 'post_link' is not defined
 2026-12-13 22:49:18,694 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Intermittent Fasting completely Reverses Diabetes In Mice: 6 Tips' (intent=list)
 2026-12-13 22:49:18,694 INFO __main__ - [Tentativa 3 (Post 1/1)] ✓ Publicado com sucesso: 'Intermittent Fasting Completely Reverses Diabetes In Mice, Even On A High-Fat Diet: 6 Tips' | 3 Pins gerados
 2026-12-13 22:49:18,701 INFO src.app.pinterest_rss - [PinterestRSS] Feeds atualizados: rss.xml (33 itens) + 11 feeds por pasta (min_date=2026-12-04)
+2026-12-15 03:33:23,194 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-12-15 03:33:23,241 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-12-15 03:33:23,419 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-15 03:33:23,470 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-15 03:33:23,543 INFO httpx2 - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-12-15 03:33:23,572 INFO __main__ - Buscando trending topics para USA...
+2026-12-15 03:33:23,906 WARNING src.app.trend_research - Failed to fetch Google Trends (404/Error): The request failed: Google returned a response with code 404. Moving to fallbacks.
+2026-12-15 03:33:27,403 INFO src.app.trend_research - Gathered 15 unique trending topics.
+2026-12-15 03:33:27,405 INFO __main__ - ═══ INICIANDO RUN DIÁRIO (Meta: 1 posts/dia | Até 6 tentativas) ═══
+2026-12-15 03:33:27,405 INFO __main__ - ─── Tentativa 1 (Post 1/1) ───
+2026-12-15 03:33:27,405 INFO __main__ - [Tentativa 1 (Post 1/1)] Usando trending topic: 5 things Stanford scientists say you’re getting wrong about protein
+2026-12-15 03:33:27,405 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#1 rodada=1 enviando...
+2026-12-15 03:33:41,762 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#1 rodada=1 OK finishReason=STOP len_chars=8126
+2026-12-15 03:33:41,948 INFO src.app.duplicate_checker - Indexed post: 5-things-stanford-scientists-say-youre-getting-wrong-about-protein (Total: 247)
+2026-12-15 03:33:41,950 INFO src.app.pinterest_seo - [PinterestSEO] Gerados 3 pins para '5 Things Stanford Scientists S': [1] The Science of Protein: 5 | [2] Stop Overcomplicating Pro | [3] 5 Things Stanford Scienti
+2026-12-15 03:33:44,765 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-15_pins.csv com 8 keywords
+2026-12-15 03:33:44,771 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'The Science of Protein: 5 Myths Stanford Experts Debunk' (intent=guide)
+2026-12-15 03:33:45,825 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-15_pins.csv com 8 keywords
+2026-12-15 03:33:45,827 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Stop Overcomplicating Protein: Fix These 5 Common Mistakes' (intent=mistakes)
+2026-12-15 03:33:46,914 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-15_pins.csv com 8 keywords
+2026-12-15 03:33:46,916 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: '5 Things Stanford Scientists Say You'Re Getting Wrong About Protein' (intent=list)
+2026-12-15 03:33:46,916 INFO __main__ - [Tentativa 1 (Post 1/1)] ✓ Publicado com sucesso: '5 Things Stanford Scientists Say You'Re Getting Wrong About Protein' | 3 Pins gerados
+2026-12-15 03:33:46,928 INFO src.app.pinterest_rss - [PinterestRSS] Feeds atualizados: rss.xml (36 itens) + 11 feeds por pasta (min_date=2026-12-04)
