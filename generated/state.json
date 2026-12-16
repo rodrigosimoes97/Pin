@@ -1,8 +1,7 @@
 {
-  "runs": 254,
+  "runs": 255,
   "offer_runs": 21,
   "recent_topics": [
-    "mediterranean-diet-may-boost-tiny-proteins-that-pr",
     "coffee-calories-have-jumped-nearly-40-sugar-isnt-t",
     "the-best-foods-to-fight-h-pylori",
     "low-testosterone-may-make-sugar-far-more-harmful-t",
@@ -51,10 +50,10 @@
     "the-next-big-weight-loss-drug-is-already-raising-u",
     "a-vitamin-b2-compound-could-unlock-a-hidden-immune",
     "intermittent-fasting-completely-reverses-diabetes-",
-    "5-things-stanford-scientists-say-you-re-getting-wr"
+    "5-things-stanford-scientists-say-you-re-getting-wr",
+    "desperate-for-heart-surgery-for-their-baby-a-famil"
   ],
   "recent_slugs": [
-    "gantenerumab-fails-to-slow-alzheimers-memory-loss",
     "scientists-find-ozempic-may-slow-aging-itself-practical-guide",
     "stop-overcomplicating-the-corporate-playbook-behind-undermining-dietary-guidelin",
     "what-nobody-tells-you-about-the-whole-grain-sweet-spot",
@@ -153,11 +152,11 @@
     "next-big-weight-loss-drug-unexpected-safety-questions",
     "a-vitamin-b2-compound-could-unlock-a-hidden-immune-defense-against-cancer",
     "intermittent-fasting-completely-reverses-diabetes-in-mice-even-on-a-high-fat-die",
-    "5-things-stanford-scientists-say-youre-getting-wrong-about-protein"
+    "5-things-stanford-scientists-say-youre-getting-wrong-about-protein",
+    "desperate-for-heart-surgery-for-their-baby-pediatric-shortages"
   ],
-  "last_run": "2026-12-15",
+  "last_run": "2026-12-16",
   "recent_tags": [
-    "longevity",
     "healthy-habits",
     "gut",
     "gut",
@@ -206,7 +205,8 @@
     "weight",
     "longevity",
     "healthy-habits",
-    "healthy-habits"
+    "healthy-habits",
+    "health"
   ],
   "tag_counts": {
     "sleep": 33,
@@ -219,7 +219,7 @@
     "anti-inflammatory": 12,
     "home-workouts": 10,
     "weight": 27,
-    "health": 64
+    "health": 65
   },
   "topic_rotation": {
     "sleep": 35,
@@ -232,10 +232,9 @@
     "home-workouts": 18,
     "weight": 44,
     "mental-wellness": 5,
-    "health": 27
+    "health": 28
   },
   "recent_titles": [
-    "Stop Overcomplicating Your Gut Bacteria and Calorie Burn",
     "Scientists Discover How Deep Sleep Builds Muscle, Burns Fat, And Boosts The Brain",
     "Massive Study Of 460,000 People Challenges Ultra-Processed Food Cancer Fears: 4 Real Fixes",
     "Stop Overcomplicating: Scientists Find 10 Different Diets Linked To Slower Aging",
@@ -294,6 +293,7 @@
     "Why The Next Big Weight-Loss Drug Is Already Raising Unexpected Safety Questions",
     "A Vitamin B2 Compound Could Unlock A Hidden Immune Defense Against Cancer",
     "Intermittent Fasting Completely Reverses Diabetes In Mice, Even On A High-Fat Diet: 6 Tips",
-    "5 Things Stanford Scientists Say You'Re Getting Wrong About Protein"
+    "5 Things Stanford Scientists Say You'Re Getting Wrong About Protein",
+    "Desperate For Heart Surgery For Their Baby: Navigating Pediatric Shortages"
   ]
 }

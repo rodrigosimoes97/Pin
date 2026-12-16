@@ -84587,3 +84587,28 @@ NameError: name 'post_link' is not defined
 2026-12-15 03:33:46,916 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: '5 Things Stanford Scientists Say You'Re Getting Wrong About Protein' (intent=list)
 2026-12-15 03:33:46,916 INFO __main__ - [Tentativa 1 (Post 1/1)] ✓ Publicado com sucesso: '5 Things Stanford Scientists Say You'Re Getting Wrong About Protein' | 3 Pins gerados
 2026-12-15 03:33:46,928 INFO src.app.pinterest_rss - [PinterestRSS] Feeds atualizados: rss.xml (36 itens) + 11 feeds por pasta (min_date=2026-12-04)
+2026-12-16 02:56:56,441 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-12-16 02:56:56,470 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-12-16 02:56:56,634 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-16 02:56:56,665 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-16 02:56:56,714 INFO httpx2 - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-12-16 02:56:56,742 INFO __main__ - Buscando trending topics para USA...
+2026-12-16 02:56:56,891 WARNING src.app.trend_research - Failed to fetch Google Trends (404/Error): The request failed: Google returned a response with code 404. Moving to fallbacks.
+2026-12-16 02:57:01,068 INFO src.app.trend_research - Gathered 14 unique trending topics.
+2026-12-16 02:57:01,070 INFO __main__ - ═══ INICIANDO RUN DIÁRIO (Meta: 1 posts/dia | Até 6 tentativas) ═══
+2026-12-16 02:57:01,070 INFO __main__ - ─── Tentativa 1 (Post 1/1) ───
+2026-12-16 02:57:01,070 INFO __main__ - [Tentativa 1 (Post 1/1)] Usando trending topic: Desperate for heart surgery for their baby, a family feels the effects of pediatric hospital shortages
+2026-12-16 02:57:01,070 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#1 rodada=1 enviando...
+2026-12-16 02:57:01,465 WARNING src.app.gemini_client - [Gemini] key#1 status=503 (alta demanda no modelo gemini-3.6-flash) — tentando próxima key
+2026-12-16 02:57:06,466 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#2 rodada=1 enviando...
+2026-12-16 02:57:40,157 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#2 rodada=1 OK finishReason=STOP len_chars=8440
+2026-12-16 02:57:40,357 INFO src.app.duplicate_checker - Indexed post: desperate-for-heart-surgery-for-their-baby-pediatric-shortages (Total: 248)
+2026-12-16 02:57:40,360 INFO src.app.pinterest_seo - [PinterestSEO] Gerados 3 pins para 'Desperate For Heart Surgery Fo': [1] Pediatric Hospital Shorta | [2] Facing Hospital Delays fo | [3] Desperate For Heart Surge
+2026-12-16 02:57:43,105 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-16_pins.csv com 8 keywords
+2026-12-16 02:57:43,108 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Pediatric Hospital Shortages: How to Advocate for Infant Heart Care' (intent=guide)
+2026-12-16 02:57:45,356 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-16_pins.csv com 8 keywords
+2026-12-16 02:57:45,358 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Facing Hospital Delays for Baby Heart Surgery? Here is What to Do' (intent=mistakes)
+2026-12-16 02:57:47,336 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-16_pins.csv com 8 keywords
+2026-12-16 02:57:47,339 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Desperate For Heart Surgery For Their Baby: Navigating Care Shortages' (intent=list)
+2026-12-16 02:57:47,339 INFO __main__ - [Tentativa 1 (Post 1/1)] ✓ Publicado com sucesso: 'Desperate For Heart Surgery For Their Baby: Navigating Pediatric Shortages' | 3 Pins gerados
+2026-12-16 02:57:47,351 INFO src.app.pinterest_rss - [PinterestRSS] Feeds atualizados: rss.xml (39 itens) + 11 feeds por pasta (min_date=2026-12-04)
