@@ -1,8 +1,7 @@
 {
-  "runs": 255,
+  "runs": 256,
   "offer_runs": 21,
   "recent_topics": [
-    "coffee-calories-have-jumped-nearly-40-sugar-isnt-t",
     "the-best-foods-to-fight-h-pylori",
     "low-testosterone-may-make-sugar-far-more-harmful-t",
     "are-supplements-the-new-snake-oil",
@@ -51,10 +50,10 @@
     "a-vitamin-b2-compound-could-unlock-a-hidden-immune",
     "intermittent-fasting-completely-reverses-diabetes-",
     "5-things-stanford-scientists-say-you-re-getting-wr",
-    "desperate-for-heart-surgery-for-their-baby-a-famil"
+    "desperate-for-heart-surgery-for-their-baby-a-famil",
+    "fish-chicken-or-beef-one-is-linked-to-a-17-lower-r"
   ],
   "recent_slugs": [
-    "scientists-find-ozempic-may-slow-aging-itself-practical-guide",
     "stop-overcomplicating-the-corporate-playbook-behind-undermining-dietary-guidelin",
     "what-nobody-tells-you-about-the-whole-grain-sweet-spot",
     "ultra-processed-foods-linked-to-hidden-muscle-fat-that-may-threaten-your-knees",
@@ -153,11 +152,11 @@
     "a-vitamin-b2-compound-could-unlock-a-hidden-immune-defense-against-cancer",
     "intermittent-fasting-completely-reverses-diabetes-in-mice-even-on-a-high-fat-die",
     "5-things-stanford-scientists-say-youre-getting-wrong-about-protein",
-    "desperate-for-heart-surgery-for-their-baby-pediatric-shortages"
+    "desperate-for-heart-surgery-for-their-baby-pediatric-shortages",
+    "fish-chicken-or-beef-one-is-linked-to-a-17-percent-lower-risk-of-depression"
   ],
   "last_run": "2026-12-16",
   "recent_tags": [
-    "healthy-habits",
     "gut",
     "gut",
     "healthy-habits",
@@ -206,12 +205,13 @@
     "longevity",
     "healthy-habits",
     "healthy-habits",
-    "health"
+    "health",
+    "mental-wellness"
   ],
   "tag_counts": {
     "sleep": 33,
     "gut": 36,
-    "mental-wellness": 25,
+    "mental-wellness": 26,
     "stress": 11,
     "healthy-habits": 69,
     "longevity": 39,
@@ -231,11 +231,10 @@
     "anti-inflammatory": 11,
     "home-workouts": 18,
     "weight": 44,
-    "mental-wellness": 5,
+    "mental-wellness": 6,
     "health": 28
   },
   "recent_titles": [
-    "Scientists Discover How Deep Sleep Builds Muscle, Burns Fat, And Boosts The Brain",
     "Massive Study Of 460,000 People Challenges Ultra-Processed Food Cancer Fears: 4 Real Fixes",
     "Stop Overcomplicating: Scientists Find 10 Different Diets Linked To Slower Aging",
     "Scientists Discover A Natural Compound That Could Protect The Brain From Too Much Salt",
@@ -294,6 +293,7 @@
     "A Vitamin B2 Compound Could Unlock A Hidden Immune Defense Against Cancer",
     "Intermittent Fasting Completely Reverses Diabetes In Mice, Even On A High-Fat Diet: 6 Tips",
     "5 Things Stanford Scientists Say You'Re Getting Wrong About Protein",
-    "Desperate For Heart Surgery For Their Baby: Navigating Pediatric Shortages"
+    "Desperate For Heart Surgery For Their Baby: Navigating Pediatric Shortages",
+    "Fish, Chicken, Or Beef? One Is Linked To A 17% Lower Risk Of Depression"
   ]
 }
