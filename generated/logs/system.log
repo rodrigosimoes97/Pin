@@ -84635,3 +84635,26 @@ NameError: name 'post_link' is not defined
 2026-12-16 17:57:57,129 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Top Mental Wellness Ideas for Everyday Wellness' (intent=list)
 2026-12-16 17:57:57,129 INFO __main__ - [Tentativa 1 (Post 1/1)] ✓ Publicado com sucesso: 'Fish, Chicken, Or Beef? One Is Linked To A 17% Lower Risk Of Depression' | 3 Pins gerados
 2026-12-16 17:57:57,142 INFO src.app.pinterest_rss - [PinterestRSS] Feeds atualizados: rss.xml (42 itens) + 11 feeds por pasta (min_date=2026-12-04)
+2026-12-17 14:17:38,339 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-12-17 14:17:38,422 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-12-17 14:17:38,633 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-17 14:17:38,723 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-17 14:17:38,833 INFO httpx2 - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-12-17 14:17:38,858 INFO __main__ - Buscando trending topics para USA...
+2026-12-17 14:17:39,008 WARNING src.app.trend_research - Failed to fetch Google Trends (404/Error): The request failed: Google returned a response with code 404. Moving to fallbacks.
+2026-12-17 14:17:41,956 INFO src.app.trend_research - Gathered 12 unique trending topics.
+2026-12-17 14:17:41,958 INFO __main__ - ═══ INICIANDO RUN DIÁRIO (Meta: 1 posts/dia | Até 6 tentativas) ═══
+2026-12-17 14:17:41,958 INFO __main__ - ─── Tentativa 1 (Post 1/1) ───
+2026-12-17 14:17:41,959 INFO __main__ - [Tentativa 1 (Post 1/1)] Usando trending topic: Vitamin B3 offers unexpected hope for children with a deadly genetic disease
+2026-12-17 14:17:41,959 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#1 rodada=1 enviando...
+2026-12-17 14:18:19,903 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#1 rodada=1 OK finishReason=STOP len_chars=7772
+2026-12-17 14:18:20,037 INFO src.app.duplicate_checker - Indexed post: vitamin-b3-offers-unexpected-hope-for-children-with-a-deadly-genetic-disease (Total: 250)
+2026-12-17 14:18:20,040 INFO src.app.pinterest_seo - [PinterestSEO] Gerados 3 pins para 'Vitamin B3 Offers Unexpected H': [1] How Vitamin B3 Supports C | [2] Understanding Genetic NAD | [3] Vitamin B3 Breakthrough: 
+2026-12-17 14:18:23,249 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-17_pins.csv com 8 keywords
+2026-12-17 14:18:23,251 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'How Vitamin B3 Supports Cellular Energy & Metabolic Health' (intent=guide)
+2026-12-17 14:18:25,931 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-17_pins.csv com 8 keywords
+2026-12-17 14:18:25,933 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Understanding Genetic NAD+ Deficiencies & Vitamin B3' (intent=mistakes)
+2026-12-17 14:18:28,344 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-17_pins.csv com 8 keywords
+2026-12-17 14:18:28,346 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Vitamin B3 Breakthrough: Hope For Rare Genetic Diseases' (intent=list)
+2026-12-17 14:18:28,346 INFO __main__ - [Tentativa 1 (Post 1/1)] ✓ Publicado com sucesso: 'Vitamin B3 Offers Unexpected Hope For Children With A Deadly Genetic Disease' | 3 Pins gerados
+2026-12-17 14:18:28,355 INFO src.app.pinterest_rss - [PinterestRSS] Feeds atualizados: rss.xml (45 itens) + 11 feeds por pasta (min_date=2026-12-04)
