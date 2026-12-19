@@ -1,5 +1,14 @@
 [
   {
+    "slug": "scientists-make-healthier-bread-using-an-ingredient-we-usually-throw-away",
+    "title": "Scientists Make Healthier Bread Using An Ingredient We Usually Throw Away",
+    "description": "Scientists make healthier bread using an ingredient we usually throw away: spent grain. Discover how upcycled fiber lowers glycemic response and boosts gut health.",
+    "date": "2026-12-19",
+    "url": "scientists-make-healthier-bread-using-an-ingredient-we-usually-throw-away",
+    "hero": "assets/2026-12-19_scientists-make-healthier-bread-using-an-ingredient-we-usually-throw-away.jpeg",
+    "tag": "gut"
+  },
+  {
     "slug": "scientists-reveal-the-hidden-cost-of-losing-weight-too-quickly",
     "title": "Scientists Reveal The Hidden Cost Of Losing Weight Too Quickly",
     "description": "Scientists reveal the hidden cost of losing weight too quickly, from lean muscle loss to metabolic adaptation. Learn evidence-based steps for safer progress.",
@@ -1789,14 +1798,5 @@
     "url": "can-diet-reverse-aging-science",
     "hero": "assets/2026-05-14_can-diet-reverse-aging-science.webp",
     "tag": "longevity"
-  },
-  {
-    "slug": "daily-habit-dementia-risk-35-percent",
-    "title": "The Simple Daily Habit That Could Slash Your Dementia Risk by 35%",
-    "description": "Discover the simple daily habit that could slash your dementia risk by 35%. Learn how to incorporate this brain-boosting activity into your routine today.",
-    "date": "2026-05-14",
-    "url": "daily-habit-dementia-risk-35-percent",
-    "hero": "assets/2026-05-14_daily-habit-dementia-risk-35-percent.webp",
-    "tag": "healthy-habits"
   }
 ]
