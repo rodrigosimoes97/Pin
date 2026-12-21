@@ -1,8 +1,7 @@
 {
-  "runs": 260,
+  "runs": 261,
   "offer_runs": 21,
   "recent_topics": [
-    "a-simple-daily-fiber-supplement-reduced-arthritis-",
     "can-coffee-help-parkinson-s-symptoms",
     "six-popular-sugar-substitutes-linked-to-faster-bra",
     "the-best-foods-to-protect-against-atrial-fibrillat",
@@ -51,10 +50,10 @@
     "vitamin-b3-offers-unexpected-hope-for-children-wit",
     "scientists-reveal-the-hidden-cost-of-losing-weight",
     "scientists-make-healthier-bread-using-an-ingredien",
-    "simple-amino-acid-supplement-dramatically-reduces-"
+    "simple-amino-acid-supplement-dramatically-reduces-",
+    "just-three-simple-food-swaps-could-make-your-meals"
   ],
   "recent_slugs": [
-    "fix-a-hidden-compound-in-healthy-foods-may-worsen-ibd",
     "stop-overcomplicating-the-burden-of-weight-bias-what-works",
     "yoga-and-mobility-for-busy-people",
     "how-i-finally-made-home-workouts-stick",
@@ -153,11 +152,11 @@
     "vitamin-b3-offers-unexpected-hope-for-children-with-a-deadly-genetic-disease",
     "scientists-reveal-the-hidden-cost-of-losing-weight-too-quickly",
     "scientists-make-healthier-bread-using-an-ingredient-we-usually-throw-away",
-    "simple-amino-acid-supplement-dramatically-reduces-alzheimers-damage-in-mice"
+    "simple-amino-acid-supplement-dramatically-reduces-alzheimers-damage-in-mice",
+    "three-simple-food-swaps-cheaper-healthier-meals"
   ],
-  "last_run": "2026-12-20",
+  "last_run": "2026-12-21",
   "recent_tags": [
-    "anti-inflammatory",
     "healthy-habits",
     "longevity",
     "healthy-habits",
@@ -206,14 +205,15 @@
     "health",
     "healthy-habits",
     "gut",
-    "longevity"
+    "longevity",
+    "healthy-habits"
   ],
   "tag_counts": {
     "sleep": 33,
     "gut": 37,
     "mental-wellness": 26,
     "stress": 11,
-    "healthy-habits": 70,
+    "healthy-habits": 71,
     "longevity": 40,
     "recipes": 10,
     "anti-inflammatory": 12,
@@ -227,7 +227,7 @@
     "stress": 23,
     "healthy-habits": 64,
     "longevity": 34,
-    "recipes": 43,
+    "recipes": 44,
     "anti-inflammatory": 11,
     "home-workouts": 18,
     "weight": 45,
@@ -235,7 +235,6 @@
     "health": 31
   },
   "recent_titles": [
-    "Scientists Discover A Surprising Link Between Vitamin C And Cancer Survival",
     "Millions Take Fish Oil For Brain Health. A Two-Year Study Found No Benefit",
     "Yoga Put To The Test: What The Science Really Shows for Health",
     "4 Action Steps: Desperate For Heart Surgery For Their Baby, A Family Feels Hospital Shortages",
@@ -294,6 +293,7 @@
     "Vitamin B3 Offers Unexpected Hope For Children With A Deadly Genetic Disease",
     "Scientists Reveal The Hidden Cost Of Losing Weight Too Quickly",
     "Scientists Make Healthier Bread Using An Ingredient We Usually Throw Away",
-    "Simple Amino Acid Supplement Dramatically Reduces Alzheimer\u2019S Damage In Mice"
+    "Simple Amino Acid Supplement Dramatically Reduces Alzheimer\u2019S Damage In Mice",
+    "Three Simple Food Swaps to Cut Grocery Bills by 34%"
   ]
 }

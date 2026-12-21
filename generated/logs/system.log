@@ -84787,3 +84787,69 @@ NameError: name 'post_link' is not defined
 2026-12-20 13:18:13,361 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Top Longevity Ideas for Everyday Wellness' (intent=list)
 2026-12-20 13:18:13,361 INFO __main__ - [Tentativa 2 (Post 1/1)] ✓ Publicado com sucesso: 'Simple Amino Acid Supplement Dramatically Reduces Alzheimer’S Damage In Mice' | 3 Pins gerados
 2026-12-20 13:18:13,379 INFO src.app.pinterest_rss - [PinterestRSS] Feeds atualizados: rss.xml (50 itens) + 11 feeds por pasta (min_date=2026-12-04)
+2026-12-21 16:51:27,203 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-12-21 16:51:27,224 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-12-21 16:51:27,421 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-21 16:51:27,459 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-21 16:51:27,507 INFO httpx2 - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-12-21 16:51:27,544 INFO __main__ - Buscando trending topics para USA...
+2026-12-21 16:51:27,626 WARNING src.app.trend_research - Failed to fetch Google Trends (404/Error): The request failed: Google returned a response with code 404. Moving to fallbacks.
+2026-12-21 16:51:31,291 INFO src.app.trend_research - Gathered 12 unique trending topics.
+2026-12-21 16:51:31,294 INFO __main__ - ═══ INICIANDO RUN DIÁRIO (Meta: 1 posts/dia | Até 6 tentativas) ═══
+2026-12-21 16:51:31,294 INFO __main__ - ─── Tentativa 1 (Post 1/1) ───
+2026-12-21 16:51:31,294 INFO __main__ - [Tentativa 1 (Post 1/1)] Usando trending topic: Japanese scientists discover a powerful anti-aging compound in aged garlic
+2026-12-21 16:51:31,294 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#1 rodada=1 enviando...
+2026-12-21 16:51:33,183 WARNING src.app.gemini_client - [Gemini] key#1 status=503 (alta demanda no modelo gemini-3.6-flash) — tentando próxima key
+2026-12-21 16:51:38,184 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#2 rodada=1 enviando...
+2026-12-21 16:51:38,685 WARNING src.app.gemini_client - [Gemini] key#2 status=503 (alta demanda no modelo gemini-3.6-flash) — tentando próxima key
+2026-12-21 16:51:43,686 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#3 rodada=1 enviando...
+2026-12-21 16:51:43,941 WARNING src.app.gemini_client - [Gemini] key#3 status=503 (alta demanda no modelo gemini-3.6-flash) — tentando próxima key
+2026-12-21 16:51:48,941 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#4 rodada=1 enviando...
+2026-12-21 16:51:49,215 WARNING src.app.gemini_client - [Gemini] key#4 status=503 (alta demanda no modelo gemini-3.6-flash) — tentando próxima key
+2026-12-21 16:51:54,215 WARNING src.app.gemini_client - [Gemini] Todas as keys falharam no modelo gemini-3.6-flash na rodada 1. Aguardando 5s antes de tentar no modelo gemini-3.8-flash.
+2026-12-21 16:51:59,215 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.8-flash key#1 rodada=2 enviando...
+2026-12-21 16:51:59,567 WARNING src.app.gemini_client - [Gemini] key#1 status=503 (alta demanda no modelo gemini-3.8-flash) — tentando próxima key
+2026-12-21 16:52:09,568 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.8-flash key#2 rodada=2 enviando...
+2026-12-21 16:52:10,367 WARNING src.app.gemini_client - [Gemini] key#2 status=503 (alta demanda no modelo gemini-3.8-flash) — tentando próxima key
+2026-12-21 16:52:20,368 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.8-flash key#3 rodada=2 enviando...
+2026-12-21 16:53:20,409 WARNING src.app.gemini_client - [Gemini] key#3 timeout
+2026-12-21 16:53:20,409 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.8-flash key#4 rodada=2 enviando...
+2026-12-21 16:53:20,802 WARNING src.app.gemini_client - [Gemini] key#4 status=503 (alta demanda no modelo gemini-3.8-flash) — tentando próxima key
+2026-12-21 16:53:30,802 WARNING src.app.gemini_client - [Gemini] Todas as keys falharam no modelo gemini-3.8-flash na rodada 2. Aguardando 10s antes de tentar no modelo gemini-3.8-flash.
+2026-12-21 16:53:40,803 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.8-flash key#1 rodada=3 enviando...
+2026-12-21 16:54:03,768 WARNING src.app.gemini_client - [Gemini] key#1 status=503 (alta demanda no modelo gemini-3.8-flash) — tentando próxima key
+2026-12-21 16:54:18,769 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.8-flash key#2 rodada=3 enviando...
+2026-12-21 16:54:19,173 WARNING src.app.gemini_client - [Gemini] key#2 status=503 (alta demanda no modelo gemini-3.8-flash) — tentando próxima key
+2026-12-21 16:54:34,173 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.8-flash key#3 rodada=3 enviando...
+2026-12-21 16:54:36,773 WARNING src.app.gemini_client - [Gemini] key#3 status=503 (alta demanda no modelo gemini-3.8-flash) — tentando próxima key
+2026-12-21 16:54:51,773 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.8-flash key#4 rodada=3 enviando...
+2026-12-21 16:54:52,045 WARNING src.app.gemini_client - [Gemini] key#4 status=503 (alta demanda no modelo gemini-3.8-flash) — tentando próxima key
+2026-12-21 16:55:07,045 ERROR __main__ - [Tentativa 1 (Post 1/1)] Gemini indisponível após 3 rodadas. Últimos erros: key#1 status=503 (alta demanda no modelo gemini-3.8-flash); key#2 status=503 (alta demanda no modelo gemini-3.8-flash); key#3 status=503 (alta demanda no modelo gemini-3.8-flash); key#4 status=503 (alta demanda no modelo gemini-3.8-flash)
+2026-12-21 16:55:07,045 WARNING __main__ - [Tentativa 1 (Post 1/1)] Tentativa descartada sem publicação.
+2026-12-21 16:55:07,045 INFO __main__ - ─── Tentativa 2 (Post 1/1) ───
+2026-12-21 16:55:07,046 INFO __main__ - [Tentativa 2 (Post 1/1)] Usando trending topic: Just three simple food swaps could make your meals healthier and up to 34% cheaper
+2026-12-21 16:55:07,046 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#1 rodada=1 enviando...
+2026-12-21 16:55:09,616 WARNING src.app.gemini_client - [Gemini] key#1 status=503 (alta demanda no modelo gemini-3.6-flash) — tentando próxima key
+2026-12-21 16:55:14,616 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#2 rodada=1 enviando...
+2026-12-21 16:55:24,726 WARNING src.app.gemini_client - [Gemini] key#2 status=503 (alta demanda no modelo gemini-3.6-flash) — tentando próxima key
+2026-12-21 16:55:29,726 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#3 rodada=1 enviando...
+2026-12-21 16:55:30,896 WARNING src.app.gemini_client - [Gemini] key#3 status=503 (alta demanda no modelo gemini-3.6-flash) — tentando próxima key
+2026-12-21 16:55:35,896 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#4 rodada=1 enviando...
+2026-12-21 16:55:38,842 WARNING src.app.gemini_client - [Gemini] key#4 status=503 (alta demanda no modelo gemini-3.6-flash) — tentando próxima key
+2026-12-21 16:55:43,842 WARNING src.app.gemini_client - [Gemini] Todas as keys falharam no modelo gemini-3.6-flash na rodada 1. Aguardando 5s antes de tentar no modelo gemini-3.8-flash.
+2026-12-21 16:55:48,842 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.8-flash key#1 rodada=2 enviando...
+2026-12-21 16:56:48,918 WARNING src.app.gemini_client - [Gemini] key#1 timeout
+2026-12-21 16:56:48,918 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.8-flash key#2 rodada=2 enviando...
+2026-12-21 16:57:28,775 WARNING src.app.gemini_client - [Gemini] key#2 status=503 (alta demanda no modelo gemini-3.8-flash) — tentando próxima key
+2026-12-21 16:57:38,776 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.8-flash key#3 rodada=2 enviando...
+2026-12-21 16:58:25,636 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.8-flash key#3 rodada=2 OK finishReason=STOP len_chars=10783
+2026-12-21 16:58:25,910 INFO src.app.duplicate_checker - Indexed post: three-simple-food-swaps-cheaper-healthier-meals (Total: 254)
+2026-12-21 16:58:25,913 INFO src.app.pinterest_seo - [PinterestSEO] Gerados 3 pins para 'Three Simple Food Swaps to Cut': [1] The Science Behind 3 Budg | [2] Grocery Bill Too High? Tr | [3] 3 Simple Food Swaps: Eat 
+2026-12-21 16:58:29,246 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-21_pins.csv com 8 keywords
+2026-12-21 16:58:29,250 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'The Science Behind 3 Budget-Friendly Food Swaps' (intent=guide)
+2026-12-21 16:58:31,357 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-21_pins.csv com 8 keywords
+2026-12-21 16:58:31,361 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Grocery Bill Too High? Try These 3 Food Swaps' (intent=mistakes)
+2026-12-21 16:58:34,686 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-21_pins.csv com 8 keywords
+2026-12-21 16:58:34,689 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: '3 Simple Food Swaps: Eat Healthier & Save 34%' (intent=list)
+2026-12-21 16:58:34,690 INFO __main__ - [Tentativa 2 (Post 1/1)] ✓ Publicado com sucesso: 'Three Simple Food Swaps to Cut Grocery Bills by 34%' | 3 Pins gerados
+2026-12-21 16:58:34,709 INFO src.app.pinterest_rss - [PinterestRSS] Feeds atualizados: rss.xml (50 itens) + 11 feeds por pasta (min_date=2026-12-04)

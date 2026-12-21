@@ -1,5 +1,14 @@
 [
   {
+    "slug": "three-simple-food-swaps-cheaper-healthier-meals",
+    "title": "Three Simple Food Swaps to Cut Grocery Bills by 34%",
+    "description": "Discover how just three simple food swaps could make your meals healthier and up to 34% cheaper, backed by nutrition science and grocery data.",
+    "date": "2026-12-21",
+    "url": "three-simple-food-swaps-cheaper-healthier-meals",
+    "hero": "assets/2026-12-21_three-simple-food-swaps-cheaper-healthier-meals.jpeg",
+    "tag": "healthy-habits"
+  },
+  {
     "slug": "simple-amino-acid-supplement-dramatically-reduces-alzheimers-damage-in-mice",
     "title": "Simple Amino Acid Supplement Dramatically Reduces Alzheimer\u2019S Damage In Mice",
     "description": "New research shows how a simple amino acid supplement dramatically reduces Alzheimer\u2019s damage in mice, plus actionable brain-health habits for adults.",
@@ -1788,15 +1797,6 @@
     "date": "2026-05-15",
     "url": "unlock-youthful-living-multivitamin-reverse-clock",
     "hero": "assets/2026-05-15_unlock-youthful-living-multivitamin-reverse-clock.webp",
-    "tag": "health"
-  },
-  {
-    "slug": "unlock-bodys-fat-burning-bone-boosting-switch",
-    "title": "Unlock Your Body's Secret: The Fat-Burning, Bone-Boosting Switch",
-    "description": "Discover how to unlock your body's secret: the fat-burning, bone-boosting switch. Learn about magnesium's role and how to tap into its power for better health.",
-    "date": "2026-05-14",
-    "url": "unlock-bodys-fat-burning-bone-boosting-switch",
-    "hero": "assets/2026-05-14_unlock-bodys-fat-burning-bone-boosting-switch.webp",
     "tag": "health"
   }
 ]
