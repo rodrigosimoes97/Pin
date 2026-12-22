@@ -84853,3 +84853,38 @@ NameError: name 'post_link' is not defined
 2026-12-21 16:58:34,689 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: '3 Simple Food Swaps: Eat Healthier & Save 34%' (intent=list)
 2026-12-21 16:58:34,690 INFO __main__ - [Tentativa 2 (Post 1/1)] ✓ Publicado com sucesso: 'Three Simple Food Swaps to Cut Grocery Bills by 34%' | 3 Pins gerados
 2026-12-21 16:58:34,709 INFO src.app.pinterest_rss - [PinterestRSS] Feeds atualizados: rss.xml (50 itens) + 11 feeds por pasta (min_date=2026-12-04)
+2026-12-22 14:58:45,252 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-12-22 14:58:45,344 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-12-22 14:58:45,570 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-22 14:58:45,666 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-22 14:58:45,774 INFO httpx2 - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-12-22 14:58:45,804 INFO __main__ - Buscando trending topics para USA...
+2026-12-22 14:58:45,946 WARNING src.app.trend_research - Failed to fetch Google Trends (404/Error): The request failed: Google returned a response with code 404. Moving to fallbacks.
+2026-12-22 14:58:50,075 INFO src.app.trend_research - Gathered 11 unique trending topics.
+2026-12-22 14:58:50,077 INFO __main__ - ═══ INICIANDO RUN DIÁRIO (Meta: 1 posts/dia | Até 6 tentativas) ═══
+2026-12-22 14:58:50,077 INFO __main__ - ─── Tentativa 1 (Post 1/1) ───
+2026-12-22 14:58:50,077 INFO __main__ - [Tentativa 1 (Post 1/1)] Usando trending topic: Japanese scientists discover a powerful anti-aging compound in aged garlic
+2026-12-22 14:58:50,077 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#1 rodada=1 enviando...
+2026-12-22 14:58:50,505 WARNING src.app.gemini_client - [Gemini] key#1 status=503 (alta demanda no modelo gemini-3.6-flash) — tentando próxima key
+2026-12-22 14:58:55,505 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#2 rodada=1 enviando...
+2026-12-22 14:58:57,740 WARNING src.app.gemini_client - [Gemini] key#2 status=503 (alta demanda no modelo gemini-3.6-flash) — tentando próxima key
+2026-12-22 14:59:02,740 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#3 rodada=1 enviando...
+2026-12-22 15:00:02,818 WARNING src.app.gemini_client - [Gemini] key#3 timeout
+2026-12-22 15:00:02,818 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#4 rodada=1 enviando...
+2026-12-22 15:00:52,561 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#4 rodada=1 OK finishReason=STOP len_chars=7638
+2026-12-22 15:00:52,561 ERROR __main__ - [Tentativa 1 (Post 1/1)] Erro no retorno estruturado do Gemini: Artigo gerado rejeitado no controle editorial: Artigo muito superficial: 466 palavras (mínimo exigido: 480)
+2026-12-22 15:00:52,561 WARNING __main__ - [Tentativa 1 (Post 1/1)] Tentativa descartada sem publicação.
+2026-12-22 15:00:52,561 INFO __main__ - ─── Tentativa 2 (Post 1/1) ───
+2026-12-22 15:00:52,562 INFO __main__ - [Tentativa 2 (Post 1/1)] Usando trending topic: Losing muscle as you age could signal a 42% higher risk of dementia
+2026-12-22 15:00:52,562 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#1 rodada=1 enviando...
+2026-12-22 15:01:31,468 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#1 rodada=1 OK finishReason=STOP len_chars=9155
+2026-12-22 15:01:31,668 INFO src.app.duplicate_checker - Indexed post: losing-muscle-as-you-age-could-signal-a-42-higher-risk-of-dementia (Total: 255)
+2026-12-22 15:01:31,670 INFO src.app.pinterest_seo - [PinterestSEO] Gerados 3 pins para 'Losing Muscle As You Age Could': [1] How Muscle Loss Elevates  | [2] Worried About Age-Related | [3] Losing Muscle As You Age 
+2026-12-22 15:01:34,865 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-22_pins.csv com 8 keywords
+2026-12-22 15:01:34,868 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'How Muscle Loss Elevates Dementia Risk & How to Stop It' (intent=guide)
+2026-12-22 15:01:36,989 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-22_pins.csv com 8 keywords
+2026-12-22 15:01:36,992 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Worried About Age-Related Muscle Loss? Protect Your Brain' (intent=mistakes)
+2026-12-22 15:01:38,819 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-22_pins.csv com 8 keywords
+2026-12-22 15:01:38,821 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Losing Muscle As You Age Could Signal A 42% Higher Risk Of Dementia' (intent=list)
+2026-12-22 15:01:38,822 INFO __main__ - [Tentativa 2 (Post 1/1)] ✓ Publicado com sucesso: 'Losing Muscle As You Age Could Signal A 42% Higher Risk Of Dementia' | 3 Pins gerados
+2026-12-22 15:01:38,837 INFO src.app.pinterest_rss - [PinterestRSS] Feeds atualizados: rss.xml (50 itens) + 11 feeds por pasta (min_date=2026-12-04)
