@@ -84888,3 +84888,26 @@ NameError: name 'post_link' is not defined
 2026-12-22 15:01:38,821 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Losing Muscle As You Age Could Signal A 42% Higher Risk Of Dementia' (intent=list)
 2026-12-22 15:01:38,822 INFO __main__ - [Tentativa 2 (Post 1/1)] ✓ Publicado com sucesso: 'Losing Muscle As You Age Could Signal A 42% Higher Risk Of Dementia' | 3 Pins gerados
 2026-12-22 15:01:38,837 INFO src.app.pinterest_rss - [PinterestRSS] Feeds atualizados: rss.xml (50 itens) + 11 feeds por pasta (min_date=2026-12-04)
+2026-12-23 14:52:05,450 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-12-23 14:52:05,475 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-12-23 14:52:05,696 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-23 14:52:06,686 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-23 14:52:06,736 INFO httpx2 - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-12-23 14:52:06,772 INFO __main__ - Buscando trending topics para USA...
+2026-12-23 14:52:06,924 WARNING src.app.trend_research - Failed to fetch Google Trends (404/Error): The request failed: Google returned a response with code 404. Moving to fallbacks.
+2026-12-23 14:52:11,628 INFO src.app.trend_research - Gathered 11 unique trending topics.
+2026-12-23 14:52:11,630 INFO __main__ - ═══ INICIANDO RUN DIÁRIO (Meta: 1 posts/dia | Até 6 tentativas) ═══
+2026-12-23 14:52:11,630 INFO __main__ - ─── Tentativa 1 (Post 1/1) ───
+2026-12-23 14:52:11,630 INFO __main__ - [Tentativa 1 (Post 1/1)] Usando trending topic: Japanese scientists discover a powerful anti-aging compound in aged garlic
+2026-12-23 14:52:11,630 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#1 rodada=1 enviando...
+2026-12-23 14:52:29,996 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#1 rodada=1 OK finishReason=STOP len_chars=9018
+2026-12-23 14:52:30,226 INFO src.app.duplicate_checker - Indexed post: japanese-scientists-discover-a-powerful-anti-aging-compound-in-aged-garlic (Total: 256)
+2026-12-23 14:52:30,229 INFO src.app.pinterest_seo - [PinterestSEO] Gerados 3 pins para 'Japanese Scientists Discover A': [1] The Science Behind Aged G | [2] Raw Garlic Upsetting Your | [3] Top Longevity Ideas for E
+2026-12-23 14:52:33,411 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-23_pins.csv com 8 keywords
+2026-12-23 14:52:33,415 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'The Science Behind Aged Garlic and Anti-Aging SAC' (intent=guide)
+2026-12-23 14:52:34,831 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-23_pins.csv com 8 keywords
+2026-12-23 14:52:34,839 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Raw Garlic Upsetting Your Stomach? Try Aged Garlic Instead' (intent=mistakes)
+2026-12-23 14:52:37,294 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-23_pins.csv com 8 keywords
+2026-12-23 14:52:37,297 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Top Longevity Ideas for Everyday Wellness' (intent=list)
+2026-12-23 14:52:37,297 INFO __main__ - [Tentativa 1 (Post 1/1)] ✓ Publicado com sucesso: 'Japanese Scientists Discover A Powerful Anti-Aging Compound In Aged Garlic' | 3 Pins gerados
+2026-12-23 14:52:37,317 INFO src.app.pinterest_rss - [PinterestRSS] Feeds atualizados: rss.xml (50 itens) + 11 feeds por pasta (min_date=2026-12-04)
