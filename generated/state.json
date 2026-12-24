@@ -1,8 +1,7 @@
 {
-  "runs": 263,
+  "runs": 264,
   "offer_runs": 21,
   "recent_topics": [
-    "the-best-foods-to-protect-against-atrial-fibrillat",
     "drinking-tea-may-help-protect-your-heart-but-there",
     "scientists-discover-a-surprising-brain-benefit-of-",
     "a-surprising-vitamin-a-discovery-is-changing-what-",
@@ -51,10 +50,10 @@
     "simple-amino-acid-supplement-dramatically-reduces-",
     "just-three-simple-food-swaps-could-make-your-meals",
     "losing-muscle-as-you-age-could-signal-a-42-higher-",
-    "japanese-scientists-discover-a-powerful-anti-aging"
+    "japanese-scientists-discover-a-powerful-anti-aging",
+    "this-simple-upgrade-to-the-mediterranean-diet-cuts"
   ],
   "recent_slugs": [
-    "how-i-finally-made-home-workouts-stick",
     "8-common-food-additives-linked-to-high-blood-pressure-and-heart-disease",
     "millions-take-calcium-and-vitamin-d-for-bone-health-a-major-review-finds-little-",
     "glp-1-weight-loss-and-diabetes-drugs-linked-to-nutritional-deficiencies-in-nearl",
@@ -153,11 +152,11 @@
     "simple-amino-acid-supplement-dramatically-reduces-alzheimers-damage-in-mice",
     "three-simple-food-swaps-cheaper-healthier-meals",
     "losing-muscle-as-you-age-could-signal-a-42-higher-risk-of-dementia",
-    "japanese-scientists-discover-a-powerful-anti-aging-compound-in-aged-garlic"
+    "japanese-scientists-discover-a-powerful-anti-aging-compound-in-aged-garlic",
+    "mediterranean-diet-upgrade-cuts-diabetes-risk-by-31"
   ],
-  "last_run": "2026-12-23",
+  "last_run": "2026-12-24",
   "recent_tags": [
-    "healthy-habits",
     "healthy-habits",
     "longevity",
     "health",
@@ -206,14 +205,15 @@
     "longevity",
     "healthy-habits",
     "longevity",
-    "longevity"
+    "longevity",
+    "healthy-habits"
   ],
   "tag_counts": {
     "sleep": 33,
     "gut": 37,
     "mental-wellness": 26,
     "stress": 11,
-    "healthy-habits": 71,
+    "healthy-habits": 72,
     "longevity": 42,
     "recipes": 10,
     "anti-inflammatory": 12,
@@ -227,7 +227,7 @@
     "stress": 23,
     "healthy-habits": 64,
     "longevity": 35,
-    "recipes": 44,
+    "recipes": 45,
     "anti-inflammatory": 11,
     "home-workouts": 18,
     "weight": 45,
@@ -235,7 +235,6 @@
     "health": 32
   },
   "recent_titles": [
-    "4 Action Steps: Desperate For Heart Surgery For Their Baby, A Family Feels Hospital Shortages",
     "Mediterranean Diet May Boost Tiny Proteins That Protect The Heart And Brain",
     "Coffee Calories Have Jumped Nearly 40%. Sugar Isnt The Biggest Culprit",
     "3 Science-Backed The Best Foods To Fight H. Pylori Habits",
@@ -294,6 +293,7 @@
     "Simple Amino Acid Supplement Dramatically Reduces Alzheimer\u2019S Damage In Mice",
     "Three Simple Food Swaps to Cut Grocery Bills by 34%",
     "Losing Muscle As You Age Could Signal A 42% Higher Risk Of Dementia",
-    "Japanese Scientists Discover A Powerful Anti-Aging Compound In Aged Garlic"
+    "Japanese Scientists Discover A Powerful Anti-Aging Compound In Aged Garlic",
+    "This Simple Upgrade To The Mediterranean Diet Cuts Diabetes Risk By 31%"
   ]
 }

@@ -84911,3 +84911,28 @@ NameError: name 'post_link' is not defined
 2026-12-23 14:52:37,297 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Top Longevity Ideas for Everyday Wellness' (intent=list)
 2026-12-23 14:52:37,297 INFO __main__ - [Tentativa 1 (Post 1/1)] ✓ Publicado com sucesso: 'Japanese Scientists Discover A Powerful Anti-Aging Compound In Aged Garlic' | 3 Pins gerados
 2026-12-23 14:52:37,317 INFO src.app.pinterest_rss - [PinterestRSS] Feeds atualizados: rss.xml (50 itens) + 11 feeds por pasta (min_date=2026-12-04)
+2026-12-24 14:50:08,905 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-12-24 14:50:08,995 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-12-24 14:50:09,219 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-24 14:50:09,305 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-24 14:50:09,410 INFO httpx2 - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-12-24 14:50:09,439 INFO __main__ - Buscando trending topics para USA...
+2026-12-24 14:50:09,569 WARNING src.app.trend_research - Failed to fetch Google Trends (404/Error): The request failed: Google returned a response with code 404. Moving to fallbacks.
+2026-12-24 14:50:12,778 INFO src.app.trend_research - Gathered 11 unique trending topics.
+2026-12-24 14:50:12,779 INFO __main__ - ═══ INICIANDO RUN DIÁRIO (Meta: 1 posts/dia | Até 6 tentativas) ═══
+2026-12-24 14:50:12,780 INFO __main__ - ─── Tentativa 1 (Post 1/1) ───
+2026-12-24 14:50:12,780 INFO __main__ - [Tentativa 1 (Post 1/1)] Usando trending topic: This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%
+2026-12-24 14:50:12,780 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#1 rodada=1 enviando...
+2026-12-24 14:50:13,057 WARNING src.app.gemini_client - [Gemini] key#1 status=503 (alta demanda no modelo gemini-3.6-flash) — tentando próxima key
+2026-12-24 14:50:18,057 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#2 rodada=1 enviando...
+2026-12-24 14:50:29,516 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#2 rodada=1 OK finishReason=STOP len_chars=8844
+2026-12-24 14:50:29,719 INFO src.app.duplicate_checker - Indexed post: mediterranean-diet-upgrade-cuts-diabetes-risk-by-31 (Total: 257)
+2026-12-24 14:50:29,721 INFO src.app.pinterest_seo - [PinterestSEO] Gerados 3 pins para 'This Simple Upgrade To The Med': [1] Science Explains: Mediter | [2] Common Healthy Habits Mis | [3] Mediterranean Diet Upgrad
+2026-12-24 14:50:32,776 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-24_pins.csv com 8 keywords
+2026-12-24 14:50:32,778 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Science Explains: Mediterranean Diet Upgrade Cuts Diabetes Risk By 31%' (intent=guide)
+2026-12-24 14:50:34,866 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-24_pins.csv com 8 keywords
+2026-12-24 14:50:34,868 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Common Healthy Habits Mistakes and How to Avoid Them' (intent=mistakes)
+2026-12-24 14:50:37,111 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-24_pins.csv com 8 keywords
+2026-12-24 14:50:37,231 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Mediterranean Diet Upgrade Cuts Diabetes Risk By 31% (Step-By-Step)' (intent=list)
+2026-12-24 14:50:37,232 INFO __main__ - [Tentativa 1 (Post 1/1)] ✓ Publicado com sucesso: 'This Simple Upgrade To The Mediterranean Diet Cuts Diabetes Risk By 31%' | 3 Pins gerados
+2026-12-24 14:50:38,143 INFO src.app.pinterest_rss - [PinterestRSS] Feeds atualizados: rss.xml (50 itens) + 11 feeds por pasta (min_date=2026-12-04)
