@@ -84936,3 +84936,26 @@ NameError: name 'post_link' is not defined
 2026-12-24 14:50:37,231 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Mediterranean Diet Upgrade Cuts Diabetes Risk By 31% (Step-By-Step)' (intent=list)
 2026-12-24 14:50:37,232 INFO __main__ - [Tentativa 1 (Post 1/1)] ✓ Publicado com sucesso: 'This Simple Upgrade To The Mediterranean Diet Cuts Diabetes Risk By 31%' | 3 Pins gerados
 2026-12-24 14:50:38,143 INFO src.app.pinterest_rss - [PinterestRSS] Feeds atualizados: rss.xml (50 itens) + 11 feeds por pasta (min_date=2026-12-04)
+2026-12-25 14:44:33,491 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-12-25 14:44:33,570 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-12-25 14:44:33,762 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-25 14:44:33,826 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-25 14:44:33,910 INFO httpx2 - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-12-25 14:44:33,939 INFO __main__ - Buscando trending topics para USA...
+2026-12-25 14:44:34,283 WARNING src.app.trend_research - Failed to fetch Google Trends (404/Error): The request failed: Google returned a response with code 404. Moving to fallbacks.
+2026-12-25 14:44:38,889 INFO src.app.trend_research - Gathered 11 unique trending topics.
+2026-12-25 14:44:38,891 INFO __main__ - ═══ INICIANDO RUN DIÁRIO (Meta: 1 posts/dia | Até 6 tentativas) ═══
+2026-12-25 14:44:38,891 INFO __main__ - ─── Tentativa 1 (Post 1/1) ───
+2026-12-25 14:44:38,891 INFO __main__ - [Tentativa 1 (Post 1/1)] Usando trending topic: Eating less sugar early in life may protect your mental health for decades
+2026-12-25 14:44:38,891 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#1 rodada=1 enviando...
+2026-12-25 14:45:00,400 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#1 rodada=1 OK finishReason=STOP len_chars=9095
+2026-12-25 14:45:00,726 INFO src.app.duplicate_checker - Indexed post: eating-less-sugar-early-in-life-may-protect-your-mental-health-for-decades (Total: 258)
+2026-12-25 14:45:00,729 INFO src.app.pinterest_seo - [PinterestSEO] Gerados 3 pins para 'Eating Less Sugar Early In Lif': [1] The Science: How Early Su | [2] Protect Long-Term Brain H | [3] Eating Less Sugar Early I
+2026-12-25 14:45:04,534 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-25_pins.csv com 8 keywords
+2026-12-25 14:45:04,537 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'The Science: How Early Sugar Exposure Shapes Brain Health' (intent=guide)
+2026-12-25 14:45:06,759 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-25_pins.csv com 8 keywords
+2026-12-25 14:45:06,762 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Protect Long-Term Brain Health: Stop Sugar Spikes Early' (intent=mistakes)
+2026-12-25 14:45:08,778 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-25_pins.csv com 8 keywords
+2026-12-25 14:45:08,780 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Eating Less Sugar Early In Life & Adult Mental Health Guide' (intent=list)
+2026-12-25 14:45:08,781 INFO __main__ - [Tentativa 1 (Post 1/1)] ✓ Publicado com sucesso: 'Eating Less Sugar Early In Life May Protect Your Mental Health For Decades' | 3 Pins gerados
+2026-12-25 14:45:08,796 INFO src.app.pinterest_rss - [PinterestRSS] Feeds atualizados: rss.xml (50 itens) + 11 feeds por pasta (min_date=2026-12-04)
