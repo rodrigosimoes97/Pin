@@ -1,8 +1,7 @@
 {
-  "runs": 265,
+  "runs": 266,
   "offer_runs": 21,
   "recent_topics": [
-    "scientists-discover-a-surprising-brain-benefit-of-",
     "a-surprising-vitamin-a-discovery-is-changing-what-",
     "healthy-recipes",
     "even-moderate-drinking-linked-to-cancer-and-early-",
@@ -51,10 +50,10 @@
     "losing-muscle-as-you-age-could-signal-a-42-higher-",
     "japanese-scientists-discover-a-powerful-anti-aging",
     "this-simple-upgrade-to-the-mediterranean-diet-cuts",
-    "eating-less-sugar-early-in-life-may-protect-your-m"
+    "eating-less-sugar-early-in-life-may-protect-your-m",
+    "foods-that-cause-halitosis"
   ],
   "recent_slugs": [
-    "millions-take-calcium-and-vitamin-d-for-bone-health-a-major-review-finds-little-",
     "glp-1-weight-loss-and-diabetes-drugs-linked-to-nutritional-deficiencies-in-nearl",
     "scientists-restore-a-brain-protein-and-reverse-signs-of-aging-in-mice",
     "what-nobody-tells-you-about-high-protein-breakfast",
@@ -153,11 +152,11 @@
     "losing-muscle-as-you-age-could-signal-a-42-higher-risk-of-dementia",
     "japanese-scientists-discover-a-powerful-anti-aging-compound-in-aged-garlic",
     "mediterranean-diet-upgrade-cuts-diabetes-risk-by-31",
-    "eating-less-sugar-early-in-life-may-protect-your-mental-health-for-decades"
+    "eating-less-sugar-early-in-life-may-protect-your-mental-health-for-decades",
+    "foods-that-cause-halitosis-hidden-dietary-triggers"
   ],
-  "last_run": "2026-12-25",
+  "last_run": "2026-12-26",
   "recent_tags": [
-    "longevity",
     "health",
     "recipes",
     "longevity",
@@ -206,14 +205,15 @@
     "longevity",
     "longevity",
     "healthy-habits",
-    "mental-wellness"
+    "mental-wellness",
+    "healthy-habits"
   ],
   "tag_counts": {
     "sleep": 33,
     "gut": 37,
     "mental-wellness": 27,
     "stress": 11,
-    "healthy-habits": 72,
+    "healthy-habits": 73,
     "longevity": 42,
     "recipes": 10,
     "anti-inflammatory": 12,
@@ -227,7 +227,7 @@
     "stress": 23,
     "healthy-habits": 64,
     "longevity": 35,
-    "recipes": 46,
+    "recipes": 47,
     "anti-inflammatory": 11,
     "home-workouts": 18,
     "weight": 45,
@@ -235,7 +235,6 @@
     "health": 32
   },
   "recent_titles": [
-    "Coffee Calories Have Jumped Nearly 40%. Sugar Isnt The Biggest Culprit",
     "3 Science-Backed The Best Foods To Fight H. Pylori Habits",
     "6 Ways Low Testosterone May Make Sugar Far More Harmful To Your Liver",
     "6 Science-Backed Habits: Are Supplements The New Snake Oil?",
@@ -294,6 +293,7 @@
     "Losing Muscle As You Age Could Signal A 42% Higher Risk Of Dementia",
     "Japanese Scientists Discover A Powerful Anti-Aging Compound In Aged Garlic",
     "This Simple Upgrade To The Mediterranean Diet Cuts Diabetes Risk By 31%",
-    "Eating Less Sugar Early In Life May Protect Your Mental Health For Decades"
+    "Eating Less Sugar Early In Life May Protect Your Mental Health For Decades",
+    "Foods That Cause Halitosis: The Hidden Dietary Triggers"
   ]
 }

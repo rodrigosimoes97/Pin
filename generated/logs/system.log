@@ -84959,3 +84959,28 @@ NameError: name 'post_link' is not defined
 2026-12-25 14:45:08,780 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Eating Less Sugar Early In Life & Adult Mental Health Guide' (intent=list)
 2026-12-25 14:45:08,781 INFO __main__ - [Tentativa 1 (Post 1/1)] ✓ Publicado com sucesso: 'Eating Less Sugar Early In Life May Protect Your Mental Health For Decades' | 3 Pins gerados
 2026-12-25 14:45:08,796 INFO src.app.pinterest_rss - [PinterestRSS] Feeds atualizados: rss.xml (50 itens) + 11 feeds por pasta (min_date=2026-12-04)
+2026-12-26 14:08:45,488 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-12-26 14:08:45,587 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-12-26 14:08:45,803 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-26 14:08:45,896 INFO httpx2 - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-26 14:08:46,002 INFO httpx2 - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-12-26 14:08:46,031 INFO __main__ - Buscando trending topics para USA...
+2026-12-26 14:08:46,168 WARNING src.app.trend_research - Failed to fetch Google Trends (404/Error): The request failed: Google returned a response with code 404. Moving to fallbacks.
+2026-12-26 14:08:50,452 INFO src.app.trend_research - Gathered 11 unique trending topics.
+2026-12-26 14:08:50,454 INFO __main__ - ═══ INICIANDO RUN DIÁRIO (Meta: 1 posts/dia | Até 6 tentativas) ═══
+2026-12-26 14:08:50,454 INFO __main__ - ─── Tentativa 1 (Post 1/1) ───
+2026-12-26 14:08:50,455 INFO __main__ - [Tentativa 1 (Post 1/1)] Usando trending topic: Foods That Cause Halitosis
+2026-12-26 14:08:50,455 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#1 rodada=1 enviando...
+2026-12-26 14:09:50,574 WARNING src.app.gemini_client - [Gemini] key#1 timeout
+2026-12-26 14:09:50,574 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#2 rodada=1 enviando...
+2026-12-26 14:10:29,870 INFO src.app.gemini_client - [Gemini] modelo=gemini-3.6-flash key#2 rodada=1 OK finishReason=STOP len_chars=8442
+2026-12-26 14:10:30,055 INFO src.app.duplicate_checker - Indexed post: foods-that-cause-halitosis-hidden-dietary-triggers (Total: 259)
+2026-12-26 14:10:30,057 INFO src.app.pinterest_seo - [PinterestSEO] Gerados 3 pins para 'Foods That Cause Halitosis: Th': [1] Understanding Foods That  | [2] Struggling with Bad Breat | [3] Foods That Cause Halitosi
+2026-12-26 14:10:32,744 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-26_pins.csv com 8 keywords
+2026-12-26 14:10:32,747 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Understanding Foods That Cause Halitosis: A Practical Guide' (intent=guide)
+2026-12-26 14:10:34,088 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-26_pins.csv com 8 keywords
+2026-12-26 14:10:34,091 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Struggling with Bad Breath? Avoid These Food Triggers' (intent=mistakes)
+2026-12-26 14:10:36,078 INFO src.app.pinterest_drafts - [PinterestDrafts] Draft salvo: 2026-12-26_pins.csv com 8 keywords
+2026-12-26 14:10:36,081 INFO src.app.pinterest_performance - [PinterestPerformance] Pin registrado/atualizado: 'Foods That Cause Halitosis: Science-Backed Prevention Tips' (intent=list)
+2026-12-26 14:10:36,081 INFO __main__ - [Tentativa 1 (Post 1/1)] ✓ Publicado com sucesso: 'Foods That Cause Halitosis: The Hidden Dietary Triggers' | 3 Pins gerados
+2026-12-26 14:10:36,098 INFO src.app.pinterest_rss - [PinterestRSS] Feeds atualizados: rss.xml (50 itens) + 11 feeds por pasta (min_date=2026-12-04)
